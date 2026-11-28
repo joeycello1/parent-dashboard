@@ -1,6 +1,160 @@
 {
-  "generatedAt": "2026-11-28T15:21:16.470Z",
+  "generatedAt": "2026-11-28T17:21:23.429Z",
   "videos": [
+    {
+      "timestamp": "2026-11-28",
+      "firstSeen": "2026-11-28",
+      "title": "Nobody Does Christmas Like Mr Bean! | FULL COMPILATION | Mr Bean Adventures",
+      "videoUrl": "https://www.youtube.com/watch?v=75SUFVFFSqQ",
+      "videoId": "75SUFVFFSqQ",
+      "thumbnail": "https://i4.ytimg.com/vi/75SUFVFFSqQ/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-28",
+      "firstSeen": "2026-11-28",
+      "title": "Deep Sea Killers: Into the Deep (Full Episode) | SPECIAL | Nat Geo Animals",
+      "videoUrl": "https://www.youtube.com/watch?v=tVablT_MOKM",
+      "videoId": "tVablT_MOKM",
+      "thumbnail": "https://i1.ytimg.com/vi/tVablT_MOKM/hqdefault.jpg",
+      "channelID": "UCDPk9MG2RexnOMGTD-YnSnA",
+      "channelName": "Nat Geo Animals",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, stories",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-28",
+      "firstSeen": "2026-11-28",
+      "title": "The Strangest Creatures in the Ocean... They Look Like Aliens! ? | Nat Geo Kids",
+      "videoUrl": "https://www.youtube.com/watch?v=ir2JIqBoF5I",
+      "videoId": "ir2JIqBoF5I",
+      "thumbnail": "https://i2.ytimg.com/vi/ir2JIqBoF5I/hqdefault.jpg",
+      "channelID": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channelName": "Nat Geo Kids",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, educational, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-28",
+      "firstSeen": "2026-11-28",
+      "title": "3 Rescue Dogs Find Families to Be Thankful For ?? | Roman to the Rescue Compilation | Nat Geo Kids",
+      "videoUrl": "https://www.youtube.com/watch?v=OQbxWrbMX0U",
+      "videoId": "OQbxWrbMX0U",
+      "thumbnail": "https://i4.ytimg.com/vi/OQbxWrbMX0U/hqdefault.jpg",
+      "channelID": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channelName": "Nat Geo Kids",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, educational, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-28",
+      "firstSeen": "2026-11-28",
+      "title": "SpongeBob Being the Best Fry Cook Ever ? | 45 Minutes | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=WFgke8t5OyU",
+      "videoId": "WFgke8t5OyU",
+      "thumbnail": "https://i4.ytimg.com/vi/WFgke8t5OyU/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-28",
+      "firstSeen": "2026-11-28",
+      "title": "Looney Tunes | Classic Foghorn Leghorn & Dog Mega Compilation | Warner Classics",
+      "videoUrl": "https://www.youtube.com/watch?v=HXh6VTikQDE",
+      "videoId": "HXh6VTikQDE",
+      "thumbnail": "https://i1.ytimg.com/vi/HXh6VTikQDE/hqdefault.jpg",
+      "channelID": "UCU0rIMU3k_AsVA8d6N1B03w",
+      "channelName": "Warner Bros Classics",
+      "category": "Looney Tunes",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "foghorn, daffy, reading",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-28",
+      "firstSeen": "2026-11-28",
+      "title": "Classic Cartoon MARATHON Vol. 6 ? | Tom & Jerry, Looney Tunes, Scooby-Doo! MEGA COMP ?? | @wbkids",
+      "videoUrl": "https://www.youtube.com/watch?v=wH5eg73iE48",
+      "videoId": "wH5eg73iE48",
+      "thumbnail": "https://i4.ytimg.com/vi/wH5eg73iE48/hqdefault.jpg",
+      "channelID": "UC9trsD1jCTXXtN3xIOIU8gg",
+      "channelName": "WB Kids",
+      "category": "Looney Tunes",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "scooby",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-11-27",
       "firstSeen": "2026-11-27",
