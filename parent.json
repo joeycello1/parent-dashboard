@@ -1,6 +1,94 @@
 {
-  "generatedAt": "2026-11-29T15:21:23.945Z",
+  "generatedAt": "2026-11-29T17:21:16.696Z",
   "videos": [
+    {
+      "timestamp": "2026-11-29",
+      "firstSeen": "2026-11-29",
+      "title": "Mr. Bean Turns His Home Into a Haunted House! | 4K | FULL COMPILATION | Mr Bean Adventures",
+      "videoUrl": "https://www.youtube.com/watch?v=b3223oFhbZ4",
+      "videoId": "b3223oFhbZ4",
+      "thumbnail": "https://i3.ytimg.com/vi/b3223oFhbZ4/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-29",
+      "firstSeen": "2026-11-29",
+      "title": "Need to Breed (Full Episode) | Great Migrations | Nat Geo Animals",
+      "videoUrl": "https://www.youtube.com/watch?v=VhaYBq_FswQ",
+      "videoId": "VhaYBq_FswQ",
+      "thumbnail": "https://i3.ytimg.com/vi/VhaYBq_FswQ/hqdefault.jpg",
+      "channelID": "UCDPk9MG2RexnOMGTD-YnSnA",
+      "channelName": "Nat Geo Animals",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, stories",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-29",
+      "firstSeen": "2026-11-29",
+      "title": "This Car is the Ultimate Rock Crawler ? | Mad Scientists Full Episode | Nat Geo Kids",
+      "videoUrl": "https://www.youtube.com/watch?v=QM2jXpoRiRs",
+      "videoId": "QM2jXpoRiRs",
+      "thumbnail": "https://i2.ytimg.com/vi/QM2jXpoRiRs/hqdefault.jpg",
+      "channelID": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channelName": "Nat Geo Kids",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, educational, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-29",
+      "firstSeen": "2026-11-29",
+      "title": "2 Hours of SpongeBob After Dark ? | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=sIjZxrHn8cc",
+      "videoId": "sIjZxrHn8cc",
+      "thumbnail": "https://i4.ytimg.com/vi/sIjZxrHn8cc/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-11-28",
       "firstSeen": "2026-11-28",
