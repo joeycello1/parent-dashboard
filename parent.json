@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-11-30T03:21:21.236Z",
+  "generatedAt": "2026-11-30T05:21:13.513Z",
   "videos": [
+    {
+      "timestamp": "2026-11-30",
+      "firstSeen": "2026-11-30",
+      "title": "Live Game Art Feedback with Zurab Barisashvili",
+      "videoUrl": "https://www.youtube.com/watch?v=HX6hMBrxD4M",
+      "videoId": "HX6hMBrxD4M",
+      "thumbnail": "https://i1.ytimg.com/vi/HX6hMBrxD4M/hqdefault.jpg",
+      "channelID": "UChRqvdy0MALQ1WK6u0FYwHw",
+      "channelName": "The Rookies",
+      "category": "Films",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "art",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-11-29",
       "firstSeen": "2026-11-29",
@@ -80,6 +102,28 @@
       "profile": "Both",
       "retentionDays": 15,
       "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-29",
+      "firstSeen": "2026-11-30",
+      "title": "CGI 3D Animated Short: Pins Perdus  | The Rookies",
+      "videoUrl": "https://www.youtube.com/watch?v=yyZHgHmKYmk",
+      "videoId": "yyZHgHmKYmk",
+      "thumbnail": "https://i2.ytimg.com/vi/yyZHgHmKYmk/hqdefault.jpg",
+      "channelID": "UChRqvdy0MALQ1WK6u0FYwHw",
+      "channelName": "The Rookies",
+      "category": "Films",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "animated short",
       "watched": {
         "jonah": false,
         "kieran": false
