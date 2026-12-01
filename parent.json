@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T15:21:24.175Z",
+  "generatedAt": "2026-12-01T17:21:40.883Z",
   "videos": [
     {
       "timestamp": "2026-12-01",
@@ -8,6 +8,204 @@
       "videoUrl": "https://www.youtube.com/watch?v=a4osJ3eOF8k",
       "videoId": "a4osJ3eOF8k",
       "thumbnail": "https://i2.ytimg.com/vi/a4osJ3eOF8k/hqdefault.jpg",
+      "channelID": "UC9trsD1jCTXXtN3xIOIU8gg",
+      "channelName": "WB Kids",
+      "category": "Looney Tunes",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "scooby",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-01",
+      "firstSeen": "2026-12-01",
+      "title": "How To Draw A Christmas Teddy Bear",
+      "videoUrl": "https://www.youtube.com/watch?v=8g_6BC_MgZ0",
+      "videoId": "8g_6BC_MgZ0",
+      "thumbnail": "https://i1.ytimg.com/vi/8g_6BC_MgZ0/hqdefault.jpg",
+      "channelID": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "channelName": "Art for Kids",
+      "category": "Stuff to Know",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "art",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-01",
+      "firstSeen": "2026-12-01",
+      "title": "Mr. Bean's Hilarious Hospital Adventure! | 4K | FULL COMPILATION | Mr Bean Adventures",
+      "videoUrl": "https://www.youtube.com/watch?v=5Ad_ByYHsak",
+      "videoId": "5Ad_ByYHsak",
+      "thumbnail": "https://i2.ytimg.com/vi/5Ad_ByYHsak/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-01",
+      "firstSeen": "2026-12-01",
+      "title": "What Is Photosynthesis? | Learn how plants make food as producers",
+      "videoUrl": "https://www.youtube.com/watch?v=HgrUKTWEnS0",
+      "videoId": "HgrUKTWEnS0",
+      "thumbnail": "https://i1.ytimg.com/vi/HgrUKTWEnS0/hqdefault.jpg",
+      "channelID": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "channelName": "Learn Bright",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "educational, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-01",
+      "firstSeen": "2026-12-01",
+      "title": "What If Earth Had Two Moons? ?| What Would Happen to Earth? | Science Explained | Dr. Binocs Show",
+      "videoUrl": "https://www.youtube.com/watch?v=Q-cngszNqKk",
+      "videoId": "Q-cngszNqKk",
+      "thumbnail": "https://i2.ytimg.com/vi/Q-cngszNqKk/hqdefault.jpg",
+      "channelID": "UCxlJ45KjG4XVcQ_hd8j227A",
+      "channelName": "Peekaboo Kidz",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "binocs, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-01",
+      "firstSeen": "2026-12-01",
+      "title": "The Best Thanksgiving! ? Food, Friends & Funny Moments | Open Season: Call of Nature",
+      "videoUrl": "https://www.youtube.com/watch?v=5J8QBwUUuUY",
+      "videoId": "5J8QBwUUuUY",
+      "thumbnail": "https://i2.ytimg.com/vi/5J8QBwUUuUY/hqdefault.jpg",
+      "channelID": "UC8u2mS-ZGT2PldXH8-zvx3A",
+      "channelName": "Scholastic After School",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-01",
+      "firstSeen": "2026-12-01",
+      "title": "Plankton's on Santa's NICE List?! ?? | \"Merry Christmas, Mr. Plankton\" Full Scene | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=pVUCy9GshiM",
+      "videoId": "pVUCy9GshiM",
+      "thumbnail": "https://i1.ytimg.com/vi/pVUCy9GshiM/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-01",
+      "firstSeen": "2026-12-01",
+      "title": "? LIVE: Christmas in Bikini Bottom Marathon ??? | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=Y9QIkcXyT6k",
+      "videoId": "Y9QIkcXyT6k",
+      "thumbnail": "https://i2.ytimg.com/vi/Y9QIkcXyT6k/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-01",
+      "firstSeen": "2026-12-01",
+      "title": "What is borderline personality disorder? - Anees Bahji",
+      "videoUrl": "https://www.youtube.com/watch?v=o5S5YWSfoK4",
+      "videoId": "o5S5YWSfoK4",
+      "thumbnail": "https://i4.ytimg.com/vi/o5S5YWSfoK4/hqdefault.jpg",
+      "channelID": "UCsooa4yRKGN_zEE8iknghZA",
+      "channelName": "TED-Ed",
+      "category": "Stuff to Know",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "ted-ed",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-01",
+      "firstSeen": "2026-12-01",
+      "title": "A Christmas Carol with a Looney Twist ? | Looney Tunes | @wbkids",
+      "videoUrl": "https://www.youtube.com/watch?v=Pd7kbdpiusc",
+      "videoId": "Pd7kbdpiusc",
+      "thumbnail": "https://i1.ytimg.com/vi/Pd7kbdpiusc/hqdefault.jpg",
       "channelID": "UC9trsD1jCTXXtN3xIOIU8gg",
       "channelName": "WB Kids",
       "category": "Looney Tunes",
