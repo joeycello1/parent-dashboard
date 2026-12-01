@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-01T03:21:15.132Z",
+  "generatedAt": "2026-12-01T05:21:33.592Z",
   "videos": [
+    {
+      "timestamp": "2026-12-01",
+      "firstSeen": "2026-12-01",
+      "title": "? LIVE! Christmas Cartoons 24/7 MARATHON ?? | Tom & Jerry, Looney Tunes, Scooby-Doo! | @wbkids",
+      "videoUrl": "https://www.youtube.com/watch?v=a4osJ3eOF8k",
+      "videoId": "a4osJ3eOF8k",
+      "thumbnail": "https://i2.ytimg.com/vi/a4osJ3eOF8k/hqdefault.jpg",
+      "channelID": "UC9trsD1jCTXXtN3xIOIU8gg",
+      "channelName": "WB Kids",
+      "category": "Looney Tunes",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "scooby",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-11-30",
       "firstSeen": "2026-11-30",
@@ -36,6 +58,28 @@
       "profile": "Both",
       "retentionDays": 30,
       "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-30",
+      "firstSeen": "2026-12-01",
+      "title": "Tattling Tiger | Weird Waters Season 2 | @ScholasticAfterSchool",
+      "videoUrl": "https://www.youtube.com/watch?v=sirifoKeDc4",
+      "videoId": "sirifoKeDc4",
+      "thumbnail": "https://i4.ytimg.com/vi/sirifoKeDc4/hqdefault.jpg",
+      "channelID": "UC8u2mS-ZGT2PldXH8-zvx3A",
+      "channelName": "Scholastic After School",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "science",
       "watched": {
         "jonah": false,
         "kieran": false
