@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-02T03:21:18.164Z",
+  "generatedAt": "2026-12-02T05:21:22.290Z",
   "videos": [
+    {
+      "timestamp": "2026-12-02",
+      "firstSeen": "2026-12-02",
+      "title": "SQUISHY BUTTER Flood to Prank My Friends in Minecraft",
+      "videoUrl": "https://www.youtube.com/watch?v=GM_sOl6gY0A",
+      "videoId": "GM_sOl6gY0A",
+      "thumbnail": "https://i4.ytimg.com/vi/GM_sOl6gY0A/hqdefault.jpg",
+      "channelID": "UC_NqVr5AA1vziN0ZLR-QiLw",
+      "channelName": "Milo and Chip",
+      "category": "Minecraft",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "minecraft",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-12-01",
       "firstSeen": "2026-12-01",
@@ -212,6 +234,94 @@
       "profile": "Both",
       "retentionDays": 60,
       "keyword": "scooby",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-01",
+      "firstSeen": "2026-12-02",
+      "title": "? LIVE: Wonders of the Animal Kingdom | 24/7 Wildlife Marathon | Nat Geo Animals",
+      "videoUrl": "https://www.youtube.com/watch?v=JEvAKgSY3II",
+      "videoId": "JEvAKgSY3II",
+      "thumbnail": "https://i3.ytimg.com/vi/JEvAKgSY3II/hqdefault.jpg",
+      "channelID": "UCDPk9MG2RexnOMGTD-YnSnA",
+      "channelName": "Nat Geo Animals",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, stories",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-01",
+      "firstSeen": "2026-12-02",
+      "title": "Thanksgiving Special | Growling Family Feast | Let's Go Bananas @ScholasticAfterSchool",
+      "videoUrl": "https://www.youtube.com/watch?v=3hB8Y_4UCSg",
+      "videoId": "3hB8Y_4UCSg",
+      "thumbnail": "https://i4.ytimg.com/vi/3hB8Y_4UCSg/hqdefault.jpg",
+      "channelID": "UC8u2mS-ZGT2PldXH8-zvx3A",
+      "channelName": "Scholastic After School",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-01",
+      "firstSeen": "2026-12-02",
+      "title": "Give the Gift of a Story this Giving Tuesday with Courtney B. Vance",
+      "videoUrl": "https://www.youtube.com/watch?v=_g6zOaj27rM",
+      "videoId": "_g6zOaj27rM",
+      "thumbnail": "https://i4.ytimg.com/vi/_g6zOaj27rM/hqdefault.jpg",
+      "channelID": "UCnBdzaRy-Ky9Vh54XJlFz1Q",
+      "channelName": "StoryLineOnline",
+      "category": "Stories",
+      "profile": "Both",
+      "retentionDays": 600,
+      "keyword": "storylineonline, reading, stories",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-01",
+      "firstSeen": "2026-12-02",
+      "title": "CGI 3D Animated Short: YLVA  | The Rookies",
+      "videoUrl": "https://www.youtube.com/watch?v=--LB7Fy3ErY",
+      "videoId": "--LB7Fy3ErY",
+      "thumbnail": "https://i2.ytimg.com/vi/--LB7Fy3ErY/hqdefault.jpg",
+      "channelID": "UChRqvdy0MALQ1WK6u0FYwHw",
+      "channelName": "The Rookies",
+      "category": "Films",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "animated short",
       "watched": {
         "jonah": false,
         "kieran": false
