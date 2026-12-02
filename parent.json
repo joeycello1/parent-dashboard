@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:21:17.857Z",
+  "generatedAt": "2026-12-02T17:21:47.652Z",
   "videos": [
     {
       "timestamp": "2026-12-02",
@@ -14,6 +14,72 @@
       "profile": "Both",
       "retentionDays": 60,
       "keyword": "minecraft",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-02",
+      "firstSeen": "2026-12-02",
+      "title": "Mr. Bean Makes a New Friend in the Snow! | FULL COMPILATION | Mr Bean Adventures",
+      "videoUrl": "https://www.youtube.com/watch?v=1X9RmtrT_x0",
+      "videoId": "1X9RmtrT_x0",
+      "thumbnail": "https://i2.ytimg.com/vi/1X9RmtrT_x0/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-02",
+      "firstSeen": "2026-12-02",
+      "title": "Animal Super Senses (Full Episode) | Superbeast | Nat Geo Animals",
+      "videoUrl": "https://www.youtube.com/watch?v=cs_ZwzrXBLo",
+      "videoId": "cs_ZwzrXBLo",
+      "thumbnail": "https://i4.ytimg.com/vi/cs_ZwzrXBLo/hqdefault.jpg",
+      "channelID": "UCDPk9MG2RexnOMGTD-YnSnA",
+      "channelName": "Nat Geo Animals",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, stories",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-02",
+      "firstSeen": "2026-12-02",
+      "title": "1 Hour of Every Time the Krusty Krab was Booked and Busy ? | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=eVT54YQqGd8",
+      "videoId": "eVT54YQqGd8",
+      "thumbnail": "https://i2.ytimg.com/vi/eVT54YQqGd8/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
       "watched": {
         "jonah": false,
         "kieran": false
