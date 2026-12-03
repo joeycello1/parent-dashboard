@@ -1,6 +1,138 @@
 {
-  "generatedAt": "2026-12-03T15:21:21.015Z",
+  "generatedAt": "2026-12-03T17:21:19.408Z",
   "videos": [
+    {
+      "timestamp": "2026-12-03",
+      "firstSeen": "2026-12-03",
+      "title": "Mr. Bean's Best Friend Has Been Stolen! | FULL COMPILATION | Mr Bean Adventures",
+      "videoUrl": "https://www.youtube.com/watch?v=atuBNsFyUnY",
+      "videoId": "atuBNsFyUnY",
+      "thumbnail": "https://i2.ytimg.com/vi/atuBNsFyUnY/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-03",
+      "firstSeen": "2026-12-03",
+      "title": "Salem Witch Trials | Learn some history of Massachusetts Bay Colony in 1692",
+      "videoUrl": "https://www.youtube.com/watch?v=UfKfb1kcoE8",
+      "videoId": "UfKfb1kcoE8",
+      "thumbnail": "https://i2.ytimg.com/vi/UfKfb1kcoE8/hqdefault.jpg",
+      "channelID": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "channelName": "Learn Bright",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "educational, social studies",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-03",
+      "firstSeen": "2026-12-03",
+      "title": "How Electric Guitars & Helicopters are Made in a Day  ?? | Compilation | Nat Geo Kids",
+      "videoUrl": "https://www.youtube.com/watch?v=2n6snKfQ6w8",
+      "videoId": "2n6snKfQ6w8",
+      "thumbnail": "https://i3.ytimg.com/vi/2n6snKfQ6w8/hqdefault.jpg",
+      "channelID": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channelName": "Nat Geo Kids",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, educational, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-03",
+      "firstSeen": "2026-12-03",
+      "title": "SpongeBob's COLDEST Food Moments ? | 10 Minutes | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=POsUFfK228o",
+      "videoId": "POsUFfK228o",
+      "thumbnail": "https://i1.ytimg.com/vi/POsUFfK228o/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-03",
+      "firstSeen": "2026-12-03",
+      "title": "The mystery behind one of the world?s deadliest diseases - Cella Wright",
+      "videoUrl": "https://www.youtube.com/watch?v=y5uNG-0_HpA",
+      "videoId": "y5uNG-0_HpA",
+      "thumbnail": "https://i2.ytimg.com/vi/y5uNG-0_HpA/hqdefault.jpg",
+      "channelID": "UCsooa4yRKGN_zEE8iknghZA",
+      "channelName": "TED-Ed",
+      "category": "Stuff to Know",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "ted-ed, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-03",
+      "firstSeen": "2026-12-03",
+      "title": "Santa Claus, Santa Claus SING-ALONG ??? | What's New, Scooby-Doo? | @wbkids",
+      "videoUrl": "https://www.youtube.com/watch?v=NWC7aCbreaU",
+      "videoId": "NWC7aCbreaU",
+      "thumbnail": "https://i3.ytimg.com/vi/NWC7aCbreaU/hqdefault.jpg",
+      "channelID": "UC9trsD1jCTXXtN3xIOIU8gg",
+      "channelName": "WB Kids",
+      "category": "Looney Tunes",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "scooby",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-12-02",
       "firstSeen": "2026-12-02",
