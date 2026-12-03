@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T03:21:15.107Z",
+  "generatedAt": "2026-12-03T05:21:15.659Z",
   "videos": [
     {
       "timestamp": "2026-12-02",
@@ -80,6 +80,28 @@
       "profile": "Both",
       "retentionDays": 15,
       "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-02",
+      "firstSeen": "2026-12-03",
+      "title": "1 Hour of Winter Drawing Fun! ?? Art Lessons for Kids",
+      "videoUrl": "https://www.youtube.com/watch?v=0xyQK-nkevw",
+      "videoId": "0xyQK-nkevw",
+      "thumbnail": "https://i1.ytimg.com/vi/0xyQK-nkevw/hqdefault.jpg",
+      "channelID": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "channelName": "Art for Kids",
+      "category": "Stuff to Know",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "art",
       "watched": {
         "jonah": false,
         "kieran": false
