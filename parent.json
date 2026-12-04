@@ -1,6 +1,182 @@
 {
-  "generatedAt": "2026-12-04T15:21:24.424Z",
+  "generatedAt": "2026-12-04T17:21:17.106Z",
   "videos": [
+    {
+      "timestamp": "2026-12-04",
+      "firstSeen": "2026-12-04",
+      "title": "How To Draw A Funny Christmas Cactus",
+      "videoUrl": "https://www.youtube.com/watch?v=VBpTerm0YpY",
+      "videoId": "VBpTerm0YpY",
+      "thumbnail": "https://i3.ytimg.com/vi/VBpTerm0YpY/hqdefault.jpg",
+      "channelID": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "channelName": "Art for Kids",
+      "category": "Stuff to Know",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "art",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-04",
+      "firstSeen": "2026-12-04",
+      "title": "A Winter Full of Fun With Mr. Bean! | FULL COMPILATION | Mr Bean Adventures",
+      "videoUrl": "https://www.youtube.com/watch?v=QXI5W8f_q9I",
+      "videoId": "QXI5W8f_q9I",
+      "thumbnail": "https://i2.ytimg.com/vi/QXI5W8f_q9I/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-04",
+      "firstSeen": "2026-12-04",
+      "title": "Santa LOST HIS JOB & Needs a NEW ONE ?? Amazon Took Over Christmas",
+      "videoUrl": "https://www.youtube.com/watch?v=bS7ju15OHXI",
+      "videoId": "bS7ju15OHXI",
+      "thumbnail": "https://i3.ytimg.com/vi/bS7ju15OHXI/hqdefault.jpg",
+      "channelID": "UC5LkU2y50pyN8j1JDgEmjwg",
+      "channelName": "Kids2Kids",
+      "category": "Vids by Kids",
+      "profile": "Both",
+      "retentionDays": 50,
+      "keyword": "kids2kids",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-04",
+      "firstSeen": "2026-12-04",
+      "title": "2+ Hours of Wildlife Conservation Documentaries | MEGA Episode Special | Nat Geo Animals",
+      "videoUrl": "https://www.youtube.com/watch?v=ioJr-PQNEk0",
+      "videoId": "ioJr-PQNEk0",
+      "thumbnail": "https://i2.ytimg.com/vi/ioJr-PQNEk0/hqdefault.jpg",
+      "channelID": "UCDPk9MG2RexnOMGTD-YnSnA",
+      "channelName": "Nat Geo Animals",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, art, science, stories",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-04",
+      "firstSeen": "2026-12-04",
+      "title": "How Dung Beetles Save the World | Amazing Facts About Dung Beetles | Dr. Binocs Show",
+      "videoUrl": "https://www.youtube.com/watch?v=Au7BadsQKug",
+      "videoId": "Au7BadsQKug",
+      "thumbnail": "https://i2.ytimg.com/vi/Au7BadsQKug/hqdefault.jpg",
+      "channelID": "UCxlJ45KjG4XVcQ_hd8j227A",
+      "channelName": "Peekaboo Kidz",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "binocs",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-04",
+      "firstSeen": "2026-12-04",
+      "title": "Krusty Krab Chaos for 30 Minutes Straight ? | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=XFTKtuyFsKg",
+      "videoId": "XFTKtuyFsKg",
+      "thumbnail": "https://i1.ytimg.com/vi/XFTKtuyFsKg/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-04",
+      "firstSeen": "2026-12-04",
+      "title": "I built a TINY LEGO WORLD...",
+      "videoUrl": "https://www.youtube.com/watch?v=3ylzzMl09H8",
+      "videoId": "3ylzzMl09H8",
+      "thumbnail": "https://i4.ytimg.com/vi/3ylzzMl09H8/hqdefault.jpg",
+      "channelID": "UCUU3GdGuQshZFRGnxAPBf_w",
+      "channelName": "TD Bricks",
+      "category": "LEGO",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "lego",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-04",
+      "firstSeen": "2026-12-04",
+      "title": "Winter Wonderland! ?? | Tom & Jerry Gokko + Looney Tunes Gokko FULL EPISODES | @wbkids",
+      "videoUrl": "https://www.youtube.com/watch?v=OKqNpUBj0MM",
+      "videoId": "OKqNpUBj0MM",
+      "thumbnail": "https://i4.ytimg.com/vi/OKqNpUBj0MM/hqdefault.jpg",
+      "channelID": "UC9trsD1jCTXXtN3xIOIU8gg",
+      "channelName": "WB Kids",
+      "category": "Looney Tunes",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "scooby",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-12-03",
       "firstSeen": "2026-12-03",
