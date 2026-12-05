@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T03:21:15.572Z",
+  "generatedAt": "2026-12-05T05:21:18.978Z",
   "videos": [
     {
       "timestamp": "2026-12-04",
@@ -168,6 +168,72 @@
       "profile": "Both",
       "retentionDays": 60,
       "keyword": "scooby",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-04",
+      "firstSeen": "2026-12-05",
+      "title": "NOOB vs PRO: LORD VERITY Safest Security House Build Challenge to Protect My Family",
+      "videoUrl": "https://www.youtube.com/watch?v=Umlv6DzHIiw",
+      "videoId": "Umlv6DzHIiw",
+      "thumbnail": "https://i2.ytimg.com/vi/Umlv6DzHIiw/hqdefault.jpg",
+      "channelID": "UC_NqVr5AA1vziN0ZLR-QiLw",
+      "channelName": "Milo and Chip",
+      "category": "Minecraft",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "minecraft",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-04",
+      "firstSeen": "2026-12-05",
+      "title": "Monsters of Lakebottom | Best Monster Moments | @ScholasticAfterSchool",
+      "videoUrl": "https://www.youtube.com/watch?v=_fiq_SC7ohM",
+      "videoId": "_fiq_SC7ohM",
+      "thumbnail": "https://i4.ytimg.com/vi/_fiq_SC7ohM/hqdefault.jpg",
+      "channelID": "UC8u2mS-ZGT2PldXH8-zvx3A",
+      "channelName": "Scholastic After School",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-04",
+      "firstSeen": "2026-12-05",
+      "title": "CGI 3D Animated Short: Confusion will be my Epitaph  | The Rookies",
+      "videoUrl": "https://www.youtube.com/watch?v=YOM38P0P5IY",
+      "videoId": "YOM38P0P5IY",
+      "thumbnail": "https://i2.ytimg.com/vi/YOM38P0P5IY/hqdefault.jpg",
+      "channelID": "UChRqvdy0MALQ1WK6u0FYwHw",
+      "channelName": "The Rookies",
+      "category": "Films",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "animated short",
       "watched": {
         "jonah": false,
         "kieran": false
