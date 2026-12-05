@@ -1,6 +1,182 @@
 {
-  "generatedAt": "2026-12-05T15:21:16.158Z",
+  "generatedAt": "2026-12-05T17:21:15.361Z",
   "videos": [
+    {
+      "timestamp": "2026-12-05",
+      "firstSeen": "2026-12-05",
+      "title": "Mr. Bean Becomes Mrs. Wicket's Personal Doctor! | 4K | FULL COMPILATION | Mr Bean Adventures",
+      "videoUrl": "https://www.youtube.com/watch?v=bPoJO7uuSPw",
+      "videoId": "bPoJO7uuSPw",
+      "thumbnail": "https://i3.ytimg.com/vi/bPoJO7uuSPw/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-05",
+      "firstSeen": "2026-12-05",
+      "title": "Europa Explained! - The Moon With Life On It?",
+      "videoUrl": "https://www.youtube.com/watch?v=2rGnm7puhrs",
+      "videoId": "2rGnm7puhrs",
+      "thumbnail": "https://i3.ytimg.com/vi/2rGnm7puhrs/hqdefault.jpg",
+      "channelID": "UCwyVRKfytvjSF6q5s7noKZQ",
+      "channelName": "Mr. DeMaio",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 300,
+      "keyword": "demaio",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-05",
+      "firstSeen": "2026-12-05",
+      "title": "Why These Snakes Are Nature's Ultimate Survivors (Full Episode) | Nat Geo Animals",
+      "videoUrl": "https://www.youtube.com/watch?v=S4A6rtwRAOw",
+      "videoId": "S4A6rtwRAOw",
+      "thumbnail": "https://i4.ytimg.com/vi/S4A6rtwRAOw/hqdefault.jpg",
+      "channelID": "UCDPk9MG2RexnOMGTD-YnSnA",
+      "channelName": "Nat Geo Animals",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, stories",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-05",
+      "firstSeen": "2026-12-05",
+      "title": "Nature's Ultimate Hide & Seek Masters! ? Can You Spot Them All? | Nat Geo Kids",
+      "videoUrl": "https://www.youtube.com/watch?v=oOLDIXq5n7k",
+      "videoId": "oOLDIXq5n7k",
+      "thumbnail": "https://i4.ytimg.com/vi/oOLDIXq5n7k/hqdefault.jpg",
+      "channelID": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channelName": "Nat Geo Kids",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, educational, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-05",
+      "firstSeen": "2026-12-05",
+      "title": "Every Whoa Factor Episode ??? | Fun Animal Facts Compilation | Nat Geo Kids",
+      "videoUrl": "https://www.youtube.com/watch?v=WY-Ozrq29VY",
+      "videoId": "WY-Ozrq29VY",
+      "thumbnail": "https://i4.ytimg.com/vi/WY-Ozrq29VY/hqdefault.jpg",
+      "channelID": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channelName": "Nat Geo Kids",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, educational, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-05",
+      "firstSeen": "2026-12-05",
+      "title": "Dumbest Moments on SpongeBob SquarePants ? | 45 Minutes | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=d0bHnRYxe1Q",
+      "videoId": "d0bHnRYxe1Q",
+      "thumbnail": "https://i1.ytimg.com/vi/d0bHnRYxe1Q/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-05",
+      "firstSeen": "2026-12-05",
+      "title": "Looney Tunes | Bugs Bunny & Pals Full Episodes | Warner Classics",
+      "videoUrl": "https://www.youtube.com/watch?v=iYHrd97CM8E",
+      "videoId": "iYHrd97CM8E",
+      "thumbnail": "https://i2.ytimg.com/vi/iYHrd97CM8E/hqdefault.jpg",
+      "channelID": "UCU0rIMU3k_AsVA8d6N1B03w",
+      "channelName": "Warner Bros Classics",
+      "category": "Looney Tunes",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "bugs, daffy, yosemite",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-05",
+      "firstSeen": "2026-12-05",
+      "title": "Cozy Christmas Classics! ??? | Tom & Jerry | @wbkids",
+      "videoUrl": "https://www.youtube.com/watch?v=0n6HvjoWct8",
+      "videoId": "0n6HvjoWct8",
+      "thumbnail": "https://i1.ytimg.com/vi/0n6HvjoWct8/hqdefault.jpg",
+      "channelID": "UC9trsD1jCTXXtN3xIOIU8gg",
+      "channelName": "WB Kids",
+      "category": "Looney Tunes",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "scooby",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-12-04",
       "firstSeen": "2026-12-04",
