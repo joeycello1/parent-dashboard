@@ -1,6 +1,94 @@
 {
-  "generatedAt": "2026-12-06T15:21:16.596Z",
+  "generatedAt": "2026-12-06T17:21:15.650Z",
   "videos": [
+    {
+      "timestamp": "2026-12-06",
+      "firstSeen": "2026-12-06",
+      "title": "A Cozy Christmas With Mr. Bean! | 4K | FULL COMPILATION | Mr Bean Adventures",
+      "videoUrl": "https://www.youtube.com/watch?v=2-PnZaDkVbw",
+      "videoId": "2-PnZaDkVbw",
+      "thumbnail": "https://i3.ytimg.com/vi/2-PnZaDkVbw/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-06",
+      "firstSeen": "2026-12-06",
+      "title": "Avengers Actors Gone Wild! | MEGA Episode Special | Nat Geo Animals",
+      "videoUrl": "https://www.youtube.com/watch?v=SnLNuE9N5qE",
+      "videoId": "SnLNuE9N5qE",
+      "thumbnail": "https://i4.ytimg.com/vi/SnLNuE9N5qE/hqdefault.jpg",
+      "channelID": "UCDPk9MG2RexnOMGTD-YnSnA",
+      "channelName": "Nat Geo Animals",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, science, stories",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-06",
+      "firstSeen": "2026-12-06",
+      "title": "Finding Treasure in Ancient Egypt ? | Lost Treasures of Egypt Full Episode | Nat Geo Kids",
+      "videoUrl": "https://www.youtube.com/watch?v=0QZpUKDAWYM",
+      "videoId": "0QZpUKDAWYM",
+      "thumbnail": "https://i1.ytimg.com/vi/0QZpUKDAWYM/hqdefault.jpg",
+      "channelID": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channelName": "Nat Geo Kids",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, educational, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-06",
+      "firstSeen": "2026-12-06",
+      "title": "2 Hours at the Krusty Krab ? | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=g_0T8zkPPDE",
+      "videoId": "g_0T8zkPPDE",
+      "thumbnail": "https://i4.ytimg.com/vi/g_0T8zkPPDE/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-12-05",
       "firstSeen": "2026-12-05",
