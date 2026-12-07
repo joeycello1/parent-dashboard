@@ -1,6 +1,72 @@
 {
-  "generatedAt": "2026-12-07T15:21:19.447Z",
+  "generatedAt": "2026-12-07T17:21:17.846Z",
   "videos": [
+    {
+      "timestamp": "2026-12-07",
+      "firstSeen": "2026-12-07",
+      "title": "Mr. Bean's Hilarious Adventures at the Dentist! | 4K | FULL COMPILATION | Mr Bean Adventures",
+      "videoUrl": "https://www.youtube.com/watch?v=ACcFaBxbBiE",
+      "videoId": "ACcFaBxbBiE",
+      "thumbnail": "https://i2.ytimg.com/vi/ACcFaBxbBiE/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-07",
+      "firstSeen": "2026-12-07",
+      "title": "Monster Jam & Hot Wheels Monster Trucks ? FAMILY Vacation Challenges ? WORLD TOUR Compilation",
+      "videoUrl": "https://www.youtube.com/watch?v=0ytXGItJOMQ",
+      "videoId": "0ytXGItJOMQ",
+      "thumbnail": "https://i1.ytimg.com/vi/0ytXGItJOMQ/hqdefault.jpg",
+      "channelID": "UC5LkU2y50pyN8j1JDgEmjwg",
+      "channelName": "Kids2Kids",
+      "category": "Vids by Kids",
+      "profile": "Both",
+      "retentionDays": 50,
+      "keyword": "kids2kids",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-07",
+      "firstSeen": "2026-12-07",
+      "title": "The Queen of Chess: How Judit Polg?r Changed the Game' read by Sarah Pidgeon",
+      "videoUrl": "https://www.youtube.com/watch?v=nkIPptWiD8s",
+      "videoId": "nkIPptWiD8s",
+      "thumbnail": "https://i3.ytimg.com/vi/nkIPptWiD8s/hqdefault.jpg",
+      "channelID": "UCnBdzaRy-Ky9Vh54XJlFz1Q",
+      "channelName": "StoryLineOnline",
+      "category": "Stories",
+      "profile": "Both",
+      "retentionDays": 600,
+      "keyword": "storylineonline",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-12-06",
       "firstSeen": "2026-12-06",
