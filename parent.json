@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T03:21:15.950Z",
+  "generatedAt": "2026-12-08T05:21:26.394Z",
   "videos": [
     {
       "timestamp": "2026-12-07",
@@ -58,6 +58,94 @@
       "profile": "Both",
       "retentionDays": 600,
       "keyword": "storylineonline",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-07",
+      "firstSeen": "2026-12-08",
+      "title": "1 Hour of Christmas Drawing Fun! ? 8 Art Lessons for Kids",
+      "videoUrl": "https://www.youtube.com/watch?v=m5DxBFIfw_k",
+      "videoId": "m5DxBFIfw_k",
+      "thumbnail": "https://i2.ytimg.com/vi/m5DxBFIfw_k/hqdefault.jpg",
+      "channelID": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "channelName": "Art for Kids",
+      "category": "Stuff to Know",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "art",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-07",
+      "firstSeen": "2026-12-08",
+      "title": "I Cheated with //WATERPARK in Minecraft Build Battle",
+      "videoUrl": "https://www.youtube.com/watch?v=mrrLwQv0CBk",
+      "videoId": "mrrLwQv0CBk",
+      "thumbnail": "https://i2.ytimg.com/vi/mrrLwQv0CBk/hqdefault.jpg",
+      "channelID": "UC_NqVr5AA1vziN0ZLR-QiLw",
+      "channelName": "Milo and Chip",
+      "category": "Minecraft",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "minecraft",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-07",
+      "firstSeen": "2026-12-08",
+      "title": "When Lunch Attacks! | Weird Waters Funny Moments | Weird Waters @ScholasticAfterSchool",
+      "videoUrl": "https://www.youtube.com/watch?v=s1WtLwtY_uA",
+      "videoId": "s1WtLwtY_uA",
+      "thumbnail": "https://i4.ytimg.com/vi/s1WtLwtY_uA/hqdefault.jpg",
+      "channelID": "UC8u2mS-ZGT2PldXH8-zvx3A",
+      "channelName": "Scholastic After School",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-07",
+      "firstSeen": "2026-12-08",
+      "title": "CGI 3D Animated Short: Tokyo Ghost: Fan Film  | The Rookies",
+      "videoUrl": "https://www.youtube.com/watch?v=1Md8D20agfo",
+      "videoId": "1Md8D20agfo",
+      "thumbnail": "https://i2.ytimg.com/vi/1Md8D20agfo/hqdefault.jpg",
+      "channelID": "UChRqvdy0MALQ1WK6u0FYwHw",
+      "channelName": "The Rookies",
+      "category": "Films",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "animated short",
       "watched": {
         "jonah": false,
         "kieran": false
