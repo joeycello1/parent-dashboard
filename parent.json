@@ -1,6 +1,138 @@
 {
-  "generatedAt": "2026-12-08T15:21:16.961Z",
+  "generatedAt": "2026-12-08T17:21:20.811Z",
   "videos": [
+    {
+      "timestamp": "2026-12-08",
+      "firstSeen": "2026-12-08",
+      "title": "A Sweet Christmas With Mr. Bean! | 4K | FULL COMPILATION | Mr Bean Adventures",
+      "videoUrl": "https://www.youtube.com/watch?v=TZYkOYvtqa0",
+      "videoId": "TZYkOYvtqa0",
+      "thumbnail": "https://i1.ytimg.com/vi/TZYkOYvtqa0/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-08",
+      "firstSeen": "2026-12-08",
+      "title": "Dinos A to Z: Xenoceratops | Learn about this uncommon dinosaur",
+      "videoUrl": "https://www.youtube.com/watch?v=_nouT5HKMDk",
+      "videoId": "_nouT5HKMDk",
+      "thumbnail": "https://i4.ytimg.com/vi/_nouT5HKMDk/hqdefault.jpg",
+      "channelID": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "channelName": "Learn Bright",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-08",
+      "firstSeen": "2026-12-08",
+      "title": "What Happens If You Never Clean Your Nose? ? | Why Is Nose Cleaning Important? | Dr. Binocs Show",
+      "videoUrl": "https://www.youtube.com/watch?v=I8JsO1K9oh8",
+      "videoId": "I8JsO1K9oh8",
+      "thumbnail": "https://i2.ytimg.com/vi/I8JsO1K9oh8/hqdefault.jpg",
+      "channelID": "UCxlJ45KjG4XVcQ_hd8j227A",
+      "channelName": "Peekaboo Kidz",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "binocs",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-08",
+      "firstSeen": "2026-12-08",
+      "title": "Elves Help SpongeBob Cook Krabby Patties?! ? | Full Scene | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=rIxuTJyrDM0",
+      "videoId": "rIxuTJyrDM0",
+      "thumbnail": "https://i3.ytimg.com/vi/rIxuTJyrDM0/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-08",
+      "firstSeen": "2026-12-08",
+      "title": "How to walk correctly - Allegra Pearl",
+      "videoUrl": "https://www.youtube.com/watch?v=hrISPUpa3sc",
+      "videoId": "hrISPUpa3sc",
+      "thumbnail": "https://i1.ytimg.com/vi/hrISPUpa3sc/hqdefault.jpg",
+      "channelID": "UCsooa4yRKGN_zEE8iknghZA",
+      "channelName": "TED-Ed",
+      "category": "Stuff to Know",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "ted-ed",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-08",
+      "firstSeen": "2026-12-08",
+      "title": "The Ghost of Christmas Past ?? | Bah, Humduck! A Looney Tunes Christmas | @wbkids",
+      "videoUrl": "https://www.youtube.com/watch?v=ps7lWex_2v0",
+      "videoId": "ps7lWex_2v0",
+      "thumbnail": "https://i1.ytimg.com/vi/ps7lWex_2v0/hqdefault.jpg",
+      "channelID": "UC9trsD1jCTXXtN3xIOIU8gg",
+      "channelName": "WB Kids",
+      "category": "Looney Tunes",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "daffy, scooby, tweety",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-12-07",
       "firstSeen": "2026-12-07",
