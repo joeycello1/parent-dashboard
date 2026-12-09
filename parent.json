@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:21:12.909Z",
+  "generatedAt": "2026-12-09T05:21:14.723Z",
   "videos": [
     {
       "timestamp": "2026-12-08",
@@ -124,6 +124,94 @@
       "profile": "Both",
       "retentionDays": 60,
       "keyword": "daffy, scooby, tweety",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-08",
+      "firstSeen": "2026-12-09",
+      "title": "AD | Hunt for Buried Treasure with a Metal Detector Starter Kit ? | Nat Geo Kids",
+      "videoUrl": "https://www.youtube.com/watch?v=zOyqYla_0qY",
+      "videoId": "zOyqYla_0qY",
+      "thumbnail": "https://i3.ytimg.com/vi/zOyqYla_0qY/hqdefault.jpg",
+      "channelID": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channelName": "Nat Geo Kids",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, educational, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-08",
+      "firstSeen": "2026-12-09",
+      "title": "Snow Adventure Cartoons ??  Winter Holiday | Open Season: Call of Nature @ScholasticAfterSchool",
+      "videoUrl": "https://www.youtube.com/watch?v=FAYTHFPNJnQ",
+      "videoId": "FAYTHFPNJnQ",
+      "thumbnail": "https://i3.ytimg.com/vi/FAYTHFPNJnQ/hqdefault.jpg",
+      "channelID": "UC8u2mS-ZGT2PldXH8-zvx3A",
+      "channelName": "Scholastic After School",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-08",
+      "firstSeen": "2026-12-09",
+      "title": "Festive Holiday Party | Jamboree, Talent Show & Birthday Fun | Let's Go Bananas",
+      "videoUrl": "https://www.youtube.com/watch?v=u52WvWGm79Y",
+      "videoId": "u52WvWGm79Y",
+      "thumbnail": "https://i2.ytimg.com/vi/u52WvWGm79Y/hqdefault.jpg",
+      "channelID": "UC8u2mS-ZGT2PldXH8-zvx3A",
+      "channelName": "Scholastic After School",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-08",
+      "firstSeen": "2026-12-09",
+      "title": "CGI 3D Animated Short: Genethic  | The Rookies",
+      "videoUrl": "https://www.youtube.com/watch?v=BKuYEMt0hR4",
+      "videoId": "BKuYEMt0hR4",
+      "thumbnail": "https://i3.ytimg.com/vi/BKuYEMt0hR4/hqdefault.jpg",
+      "channelID": "UChRqvdy0MALQ1WK6u0FYwHw",
+      "channelName": "The Rookies",
+      "category": "Films",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "animated short",
       "watched": {
         "jonah": false,
         "kieran": false
