@@ -1,6 +1,72 @@
 {
-  "generatedAt": "2026-12-09T15:21:13.909Z",
+  "generatedAt": "2026-12-09T17:21:21.463Z",
   "videos": [
+    {
+      "timestamp": "2026-12-09",
+      "firstSeen": "2026-12-09",
+      "title": "Mr. Bean Goes From Birthday Guest to Restaurant Chef! | 4K | FULL COMPILATION | Mr Bean Adventures",
+      "videoUrl": "https://www.youtube.com/watch?v=d_gpCSQ57Pk",
+      "videoId": "d_gpCSQ57Pk",
+      "thumbnail": "https://i1.ytimg.com/vi/d_gpCSQ57Pk/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-09",
+      "firstSeen": "2026-12-09",
+      "title": "Christian Cooper Braves Waterfalls & Caves for Rare Rainforest Birds | Nat Geo",
+      "videoUrl": "https://www.youtube.com/watch?v=RmupXPybbgU",
+      "videoId": "RmupXPybbgU",
+      "thumbnail": "https://i3.ytimg.com/vi/RmupXPybbgU/hqdefault.jpg",
+      "channelID": "UCDPk9MG2RexnOMGTD-YnSnA",
+      "channelName": "Nat Geo Animals",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, stories",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-09",
+      "firstSeen": "2026-12-09",
+      "title": "100 Minutes of SpongeBob's Best Food Moments ? | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=Q7zExr_pOIs",
+      "videoId": "Q7zExr_pOIs",
+      "thumbnail": "https://i2.ytimg.com/vi/Q7zExr_pOIs/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-12-08",
       "firstSeen": "2026-12-08",
