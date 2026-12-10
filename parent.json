@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T03:21:16.984Z",
+  "generatedAt": "2026-12-10T05:21:16.512Z",
   "videos": [
     {
       "timestamp": "2026-12-09",
@@ -58,6 +58,50 @@
       "profile": "Both",
       "retentionDays": 15,
       "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-09",
+      "firstSeen": "2026-12-10",
+      "title": "How To Draw Flurry The Winter Bunny Making A Snow Angel",
+      "videoUrl": "https://www.youtube.com/watch?v=8JbtJbAW5To",
+      "videoId": "8JbtJbAW5To",
+      "thumbnail": "https://i1.ytimg.com/vi/8JbtJbAW5To/hqdefault.jpg",
+      "channelID": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "channelName": "Art for Kids",
+      "category": "Stuff to Know",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "art",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-09",
+      "firstSeen": "2026-12-10",
+      "title": "LOCKED on ONE LUCKY BLOCK in Minecraft!",
+      "videoUrl": "https://www.youtube.com/watch?v=FCllFfo34Lc",
+      "videoId": "FCllFfo34Lc",
+      "thumbnail": "https://i3.ytimg.com/vi/FCllFfo34Lc/hqdefault.jpg",
+      "channelID": "UC_NqVr5AA1vziN0ZLR-QiLw",
+      "channelName": "Milo and Chip",
+      "category": "Minecraft",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "minecraft",
       "watched": {
         "jonah": false,
         "kieran": false
