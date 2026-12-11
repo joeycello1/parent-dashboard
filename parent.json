@@ -1,6 +1,94 @@
 {
-  "generatedAt": "2026-12-11T03:21:15.959Z",
+  "generatedAt": "2026-12-11T05:21:15.774Z",
   "videos": [
+    {
+      "timestamp": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "title": "How To Draw A Funny Snowman With Penguins | Folding Surprise",
+      "videoUrl": "https://www.youtube.com/watch?v=ZVuVahZcB1E",
+      "videoId": "ZVuVahZcB1E",
+      "thumbnail": "https://i3.ytimg.com/vi/ZVuVahZcB1E/hqdefault.jpg",
+      "channelID": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "channelName": "Art for Kids",
+      "category": "Stuff to Know",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "art",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "title": "SpongeBob's Most Unlikely Duos ? | 30 Minutes | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=RAb_gxWsdFo",
+      "videoId": "RAb_gxWsdFo",
+      "thumbnail": "https://i3.ytimg.com/vi/RAb_gxWsdFo/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "title": "Christmas Cookie FEAST ? | Scooby-Doo! | @wbkids",
+      "videoUrl": "https://www.youtube.com/watch?v=LOntRDaFrA0",
+      "videoId": "LOntRDaFrA0",
+      "thumbnail": "https://i1.ytimg.com/vi/LOntRDaFrA0/hqdefault.jpg",
+      "channelID": "UC9trsD1jCTXXtN3xIOIU8gg",
+      "channelName": "WB Kids",
+      "category": "Looney Tunes",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "scooby",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "title": "CGI 3D Animated Short: From Above  | The Rookies",
+      "videoUrl": "https://www.youtube.com/watch?v=yX5bpU0OXnw",
+      "videoId": "yX5bpU0OXnw",
+      "thumbnail": "https://i2.ytimg.com/vi/yX5bpU0OXnw/hqdefault.jpg",
+      "channelID": "UChRqvdy0MALQ1WK6u0FYwHw",
+      "channelName": "The Rookies",
+      "category": "Films",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "animated short",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-12-09",
       "firstSeen": "2026-12-09",
