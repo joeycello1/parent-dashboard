@@ -1,6 +1,182 @@
 {
-  "generatedAt": "2026-12-11T15:21:27.865Z",
+  "generatedAt": "2026-12-11T17:21:15.627Z",
   "videos": [
+    {
+      "timestamp": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "title": "Mr. Bean Takes Cleaning Way Too Seriously! | 4K | FULL COMPILATION | Mr Bean Adventures",
+      "videoUrl": "https://www.youtube.com/watch?v=f7O4-7VUkcI",
+      "videoId": "f7O4-7VUkcI",
+      "thumbnail": "https://i3.ytimg.com/vi/f7O4-7VUkcI/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "title": "Monster Jam & Hot Wheels Monster Trucks - MARVEL AVENGERS DOOMSDAY RACE",
+      "videoUrl": "https://www.youtube.com/watch?v=ZOUwE3jNY2g",
+      "videoId": "ZOUwE3jNY2g",
+      "thumbnail": "https://i3.ytimg.com/vi/ZOUwE3jNY2g/hqdefault.jpg",
+      "channelID": "UC5LkU2y50pyN8j1JDgEmjwg",
+      "channelName": "Kids2Kids",
+      "category": "Vids by Kids",
+      "profile": "Both",
+      "retentionDays": 50,
+      "keyword": "kids2kids",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "title": "Inside Savage Predator Battles | MEGA Episode Special | Nat Geo Animals",
+      "videoUrl": "https://www.youtube.com/watch?v=6wy1W50PPL8",
+      "videoId": "6wy1W50PPL8",
+      "thumbnail": "https://i3.ytimg.com/vi/6wy1W50PPL8/hqdefault.jpg",
+      "channelID": "UCDPk9MG2RexnOMGTD-YnSnA",
+      "channelName": "Nat Geo Animals",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, stories",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "title": "Why Does Your Tongue Stick to a Frozen Pole? ? | How to Unstick Safely? | Dr. Binocs Show",
+      "videoUrl": "https://www.youtube.com/watch?v=42tjLk6QN5A",
+      "videoId": "42tjLk6QN5A",
+      "thumbnail": "https://i1.ytimg.com/vi/42tjLk6QN5A/hqdefault.jpg",
+      "channelID": "UCxlJ45KjG4XVcQ_hd8j227A",
+      "channelName": "Peekaboo Kidz",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "binocs, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "title": "Are You Scared of the Boogeyman?! ? | Full Episode | Camp Lakebottom | Scholastic After School",
+      "videoUrl": "https://www.youtube.com/watch?v=gS2-17EsYQo",
+      "videoId": "gS2-17EsYQo",
+      "thumbnail": "https://i4.ytimg.com/vi/gS2-17EsYQo/hqdefault.jpg",
+      "channelID": "UC8u2mS-ZGT2PldXH8-zvx3A",
+      "channelName": "Scholastic After School",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "title": "Plankton ALMOST Stealing The Krabby Patty Formula ?? | 50 Minutes | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=fZ9P5e-qInY",
+      "videoId": "fZ9P5e-qInY",
+      "thumbnail": "https://i3.ytimg.com/vi/fZ9P5e-qInY/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "title": "Christmas CHAOS! ?? | Tom & Jerry Gokko + Looney Tunes Gokko FULL EPISODES | @wbkids",
+      "videoUrl": "https://www.youtube.com/watch?v=Yijgc5ShFws",
+      "videoId": "Yijgc5ShFws",
+      "thumbnail": "https://i2.ytimg.com/vi/Yijgc5ShFws/hqdefault.jpg",
+      "channelID": "UC9trsD1jCTXXtN3xIOIU8gg",
+      "channelName": "WB Kids",
+      "category": "Looney Tunes",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "scooby",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "title": "Live Game Art Feedback with Zurab Barisashvili",
+      "videoUrl": "https://www.youtube.com/watch?v=Rv1kHJs0pHs",
+      "videoId": "Rv1kHJs0pHs",
+      "thumbnail": "https://i3.ytimg.com/vi/Rv1kHJs0pHs/hqdefault.jpg",
+      "channelID": "UChRqvdy0MALQ1WK6u0FYwHw",
+      "channelName": "The Rookies",
+      "category": "Films",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "art",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-12-10",
       "firstSeen": "2026-12-11",
