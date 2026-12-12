@@ -1,6 +1,182 @@
 {
-  "generatedAt": "2026-12-12T15:21:17.392Z",
+  "generatedAt": "2026-12-12T17:21:13.107Z",
   "videos": [
+    {
+      "timestamp": "2026-12-12",
+      "firstSeen": "2026-12-12",
+      "title": "Animation vs. Sonic",
+      "videoUrl": "https://www.youtube.com/watch?v=Kyhr9mNSQUk",
+      "videoId": "Kyhr9mNSQUk",
+      "thumbnail": "https://i4.ytimg.com/vi/Kyhr9mNSQUk/hqdefault.jpg",
+      "channelID": "UCbKWv2x9t6u8yZoB3KcPtnw",
+      "channelName": "Alan Becker",
+      "category": "Cartoons",
+      "profile": "Both",
+      "retentionDays": 200,
+      "keyword": "alan becker",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-12",
+      "firstSeen": "2026-12-12",
+      "title": "Enjoy the Winter Season With Mr. Bean! | 4K | FULL COMPILATION | Mr Bean Adventures",
+      "videoUrl": "https://www.youtube.com/watch?v=_V8YAOD-uG0",
+      "videoId": "_V8YAOD-uG0",
+      "thumbnail": "https://i4.ytimg.com/vi/_V8YAOD-uG0/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-12",
+      "firstSeen": "2026-12-12",
+      "title": "Mountain Queens (Full Episode) | Narrated by Angela Bassett | Nat Geo Animals",
+      "videoUrl": "https://www.youtube.com/watch?v=ApnlhAQW00U",
+      "videoId": "ApnlhAQW00U",
+      "thumbnail": "https://i2.ytimg.com/vi/ApnlhAQW00U/hqdefault.jpg",
+      "channelID": "UCDPk9MG2RexnOMGTD-YnSnA",
+      "channelName": "Nat Geo Animals",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, stories",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-12",
+      "firstSeen": "2026-12-12",
+      "title": "Wildest Animals of America's National Parks! ?? Animal Facts for Kids | Nat Geo Kids",
+      "videoUrl": "https://www.youtube.com/watch?v=Bh9CiVuFFmA",
+      "videoId": "Bh9CiVuFFmA",
+      "thumbnail": "https://i3.ytimg.com/vi/Bh9CiVuFFmA/hqdefault.jpg",
+      "channelID": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channelName": "Nat Geo Kids",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, educational, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-12",
+      "firstSeen": "2026-12-12",
+      "title": "Super Animals Full Episode Compilation | Animal Superheroes | Nat Geo Kids",
+      "videoUrl": "https://www.youtube.com/watch?v=VCQJk-OQQTk",
+      "videoId": "VCQJk-OQQTk",
+      "thumbnail": "https://i3.ytimg.com/vi/VCQJk-OQQTk/hqdefault.jpg",
+      "channelID": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channelName": "Nat Geo Kids",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, educational, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-12",
+      "firstSeen": "2026-12-12",
+      "title": "1 Hour of SpongeBob's Funniest Moments from Season 2 ? | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=vDks9Y5rgNs",
+      "videoId": "vDks9Y5rgNs",
+      "thumbnail": "https://i3.ytimg.com/vi/vDks9Y5rgNs/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-12",
+      "firstSeen": "2026-12-12",
+      "title": "Looney Tunes | Tweety & Sylvester Compilation | Vol. 10 | Warner Classics",
+      "videoUrl": "https://www.youtube.com/watch?v=yJL2vWRDbYc",
+      "videoId": "yJL2vWRDbYc",
+      "thumbnail": "https://i2.ytimg.com/vi/yJL2vWRDbYc/hqdefault.jpg",
+      "channelID": "UCU0rIMU3k_AsVA8d6N1B03w",
+      "channelName": "Warner Bros Classics",
+      "category": "Looney Tunes",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "sylvester, tweety",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-12",
+      "firstSeen": "2026-12-12",
+      "title": "Holiday Classic Cartoons! ?? | Tom & Jerry MEGA COMP | @wbkids",
+      "videoUrl": "https://www.youtube.com/watch?v=5u52v31YnKU",
+      "videoId": "5u52v31YnKU",
+      "thumbnail": "https://i2.ytimg.com/vi/5u52v31YnKU/hqdefault.jpg",
+      "channelID": "UC9trsD1jCTXXtN3xIOIU8gg",
+      "channelName": "WB Kids",
+      "category": "Looney Tunes",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "scooby",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-12-11",
       "firstSeen": "2026-12-11",
@@ -190,6 +366,358 @@
       "profile": "Both",
       "retentionDays": 60,
       "keyword": "minecraft",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-11",
+      "firstSeen": "2026-12-12",
+      "title": "ASL September 11",
+      "videoUrl": "https://www.youtube.com/watch?v=h84dh_mThkQ",
+      "videoId": "h84dh_mThkQ",
+      "thumbnail": "https://i1.ytimg.com/vi/h84dh_mThkQ/hqdefault.jpg",
+      "channelID": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "channelName": "Learn Bright",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "social studies",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-11",
+      "firstSeen": "2026-12-12",
+      "title": "ASL Ramadan for Kids",
+      "videoUrl": "https://www.youtube.com/watch?v=xOpGakWZaVY",
+      "videoId": "xOpGakWZaVY",
+      "thumbnail": "https://i1.ytimg.com/vi/xOpGakWZaVY/hqdefault.jpg",
+      "channelID": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "channelName": "Learn Bright",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "educational, social studies",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-11",
+      "firstSeen": "2026-12-12",
+      "title": "ASL Mosquitoes for Kids",
+      "videoUrl": "https://www.youtube.com/watch?v=bO9KRns4i2k",
+      "videoId": "bO9KRns4i2k",
+      "thumbnail": "https://i3.ytimg.com/vi/bO9KRns4i2k/hqdefault.jpg",
+      "channelID": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "channelName": "Learn Bright",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "educational, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-11",
+      "firstSeen": "2026-12-12",
+      "title": "ASL Historical Events in February",
+      "videoUrl": "https://www.youtube.com/watch?v=LAdYBEc61AA",
+      "videoId": "LAdYBEc61AA",
+      "thumbnail": "https://i1.ytimg.com/vi/LAdYBEc61AA/hqdefault.jpg",
+      "channelID": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "channelName": "Learn Bright",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "educational, social studies",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-11",
+      "firstSeen": "2026-12-12",
+      "title": "ASL Groundhog Day Fun Facts",
+      "videoUrl": "https://www.youtube.com/watch?v=xF-vKX2wE7s",
+      "videoId": "xF-vKX2wE7s",
+      "thumbnail": "https://i1.ytimg.com/vi/xF-vKX2wE7s/hqdefault.jpg",
+      "channelID": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "channelName": "Learn Bright",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "educational, social studies",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-11",
+      "firstSeen": "2026-12-12",
+      "title": "ASL Food Web for Kids",
+      "videoUrl": "https://www.youtube.com/watch?v=ZD_DCzbtDOc",
+      "videoId": "ZD_DCzbtDOc",
+      "thumbnail": "https://i3.ytimg.com/vi/ZD_DCzbtDOc/hqdefault.jpg",
+      "channelID": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "channelName": "Learn Bright",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "educational, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-11",
+      "firstSeen": "2026-12-12",
+      "title": "ASL Dinos A to Z: Velociraptor",
+      "videoUrl": "https://www.youtube.com/watch?v=PM2HOSKi7Qo",
+      "videoId": "PM2HOSKi7Qo",
+      "thumbnail": "https://i1.ytimg.com/vi/PM2HOSKi7Qo/hqdefault.jpg",
+      "channelID": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "channelName": "Learn Bright",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "science, speedy",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-11",
+      "firstSeen": "2026-12-12",
+      "title": "ASL Dinos A to Z: Oviraptor",
+      "videoUrl": "https://www.youtube.com/watch?v=cJFTw6o4knE",
+      "videoId": "cJFTw6o4knE",
+      "thumbnail": "https://i4.ytimg.com/vi/cJFTw6o4knE/hqdefault.jpg",
+      "channelID": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "channelName": "Learn Bright",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-11",
+      "firstSeen": "2026-12-12",
+      "title": "ASL Dinos A to Z: Nedoceratops",
+      "videoUrl": "https://www.youtube.com/watch?v=t7SHusDrZSY",
+      "videoId": "t7SHusDrZSY",
+      "thumbnail": "https://i1.ytimg.com/vi/t7SHusDrZSY/hqdefault.jpg",
+      "channelID": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "channelName": "Learn Bright",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-11",
+      "firstSeen": "2026-12-12",
+      "title": "ASL Dinos A to Z: Mosasaur",
+      "videoUrl": "https://www.youtube.com/watch?v=xrq9s-zHhCg",
+      "videoId": "xrq9s-zHhCg",
+      "thumbnail": "https://i1.ytimg.com/vi/xrq9s-zHhCg/hqdefault.jpg",
+      "channelID": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "channelName": "Learn Bright",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-11",
+      "firstSeen": "2026-12-12",
+      "title": "ASL Dinos A to Z: Leptoceratops",
+      "videoUrl": "https://www.youtube.com/watch?v=FUljhr4TAs0",
+      "videoId": "FUljhr4TAs0",
+      "thumbnail": "https://i3.ytimg.com/vi/FUljhr4TAs0/hqdefault.jpg",
+      "channelID": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "channelName": "Learn Bright",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-11",
+      "firstSeen": "2026-12-12",
+      "title": "ASL Dinos A to Z: Hadrosaurus",
+      "videoUrl": "https://www.youtube.com/watch?v=GodwLzN0URo",
+      "videoId": "GodwLzN0URo",
+      "thumbnail": "https://i4.ytimg.com/vi/GodwLzN0URo/hqdefault.jpg",
+      "channelID": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "channelName": "Learn Bright",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-11",
+      "firstSeen": "2026-12-12",
+      "title": "ASL Dinos A to Z: Giganotosaurus",
+      "videoUrl": "https://www.youtube.com/watch?v=8AVCeuTwD4M",
+      "videoId": "8AVCeuTwD4M",
+      "thumbnail": "https://i1.ytimg.com/vi/8AVCeuTwD4M/hqdefault.jpg",
+      "channelID": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "channelName": "Learn Bright",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-11",
+      "firstSeen": "2026-12-12",
+      "title": "ASL Dinos A to Z: Fukuisaurus",
+      "videoUrl": "https://www.youtube.com/watch?v=SvJE2uBSV80",
+      "videoId": "SvJE2uBSV80",
+      "thumbnail": "https://i4.ytimg.com/vi/SvJE2uBSV80/hqdefault.jpg",
+      "channelID": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "channelName": "Learn Bright",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-11",
+      "firstSeen": "2026-12-12",
+      "title": "ASL Careers for Kids: Zookeeper",
+      "videoUrl": "https://www.youtube.com/watch?v=veddYy3abSo",
+      "videoId": "veddYy3abSo",
+      "thumbnail": "https://i3.ytimg.com/vi/veddYy3abSo/hqdefault.jpg",
+      "channelID": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "channelName": "Learn Bright",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-11",
+      "firstSeen": "2026-12-12",
+      "title": "CGI 3D Animated Short: From Ice to the Void  | The Rookies",
+      "videoUrl": "https://www.youtube.com/watch?v=Dqjx5VRhskg",
+      "videoId": "Dqjx5VRhskg",
+      "thumbnail": "https://i1.ytimg.com/vi/Dqjx5VRhskg/hqdefault.jpg",
+      "channelID": "UChRqvdy0MALQ1WK6u0FYwHw",
+      "channelName": "The Rookies",
+      "category": "Films",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "animated short",
       "watched": {
         "jonah": false,
         "kieran": false
