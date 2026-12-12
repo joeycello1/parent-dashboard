@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T03:21:15.262Z",
+  "generatedAt": "2026-12-12T05:21:18.334Z",
   "videos": [
     {
       "timestamp": "2026-12-11",
@@ -168,6 +168,28 @@
       "profile": "Both",
       "retentionDays": 60,
       "keyword": "art",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-11",
+      "firstSeen": "2026-12-12",
+      "title": "POOR vs RICH CAR TUNNEL Challenge in Minecraft!",
+      "videoUrl": "https://www.youtube.com/watch?v=DwkUqSq2wIk",
+      "videoId": "DwkUqSq2wIk",
+      "thumbnail": "https://i1.ytimg.com/vi/DwkUqSq2wIk/hqdefault.jpg",
+      "channelID": "UC_NqVr5AA1vziN0ZLR-QiLw",
+      "channelName": "Milo and Chip",
+      "category": "Minecraft",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "minecraft",
       "watched": {
         "jonah": false,
         "kieran": false
