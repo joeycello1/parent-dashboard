@@ -1,6 +1,116 @@
 {
-  "generatedAt": "2026-12-13T15:21:13.495Z",
+  "generatedAt": "2026-12-13T17:21:28.090Z",
   "videos": [
+    {
+      "timestamp": "2026-12-13",
+      "firstSeen": "2026-12-13",
+      "title": "Mr. Bean Starts His Own Car Wash Business! | 4K | FULL COMPILATION | Mr Bean Adventures",
+      "videoUrl": "https://www.youtube.com/watch?v=yqwhHG98F6A",
+      "videoId": "yqwhHG98F6A",
+      "thumbnail": "https://i2.ytimg.com/vi/yqwhHG98F6A/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-13",
+      "firstSeen": "2026-12-13",
+      "title": "Kingdom of the White Wolf Documentary Special | Nat Geo Animals",
+      "videoUrl": "https://www.youtube.com/watch?v=_azBcmVq4X8",
+      "videoId": "_azBcmVq4X8",
+      "thumbnail": "https://i4.ytimg.com/vi/_azBcmVq4X8/hqdefault.jpg",
+      "channelID": "UCDPk9MG2RexnOMGTD-YnSnA",
+      "channelName": "Nat Geo Animals",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, stories",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-13",
+      "firstSeen": "2026-12-13",
+      "title": "Funniest Pets and Wildlife ? | AFV: Animal Edition Full Episode | Nat Geo Kids",
+      "videoUrl": "https://www.youtube.com/watch?v=5USid12glmI",
+      "videoId": "5USid12glmI",
+      "thumbnail": "https://i2.ytimg.com/vi/5USid12glmI/hqdefault.jpg",
+      "channelID": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channelName": "Nat Geo Kids",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, educational, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-13",
+      "firstSeen": "2026-12-13",
+      "title": "3 Hours of SpongeBob Crying ? | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=pWucAKAFh_k",
+      "videoId": "pWucAKAFh_k",
+      "thumbnail": "https://i1.ytimg.com/vi/pWucAKAFh_k/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-13",
+      "firstSeen": "2026-12-13",
+      "title": "Breaking Into AAA Game Art: Live Q&A with PlayStation Artist Javier Perez",
+      "videoUrl": "https://www.youtube.com/watch?v=jsEvozeXwVo",
+      "videoId": "jsEvozeXwVo",
+      "thumbnail": "https://i3.ytimg.com/vi/jsEvozeXwVo/hqdefault.jpg",
+      "channelID": "UChRqvdy0MALQ1WK6u0FYwHw",
+      "channelName": "The Rookies",
+      "category": "Films",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "art",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-12-12",
       "firstSeen": "2026-12-12",
