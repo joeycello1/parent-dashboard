@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T03:21:13.537Z",
+  "generatedAt": "2026-12-13T05:21:12.655Z",
   "videos": [
     {
       "timestamp": "2026-12-12",
@@ -168,6 +168,72 @@
       "profile": "Both",
       "retentionDays": 60,
       "keyword": "scooby",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-12",
+      "firstSeen": "2026-12-13",
+      "title": "How Minecraft Mobs Act when you leave?",
+      "videoUrl": "https://www.youtube.com/watch?v=WB9dnndC_xA",
+      "videoId": "WB9dnndC_xA",
+      "thumbnail": "https://i4.ytimg.com/vi/WB9dnndC_xA/hqdefault.jpg",
+      "channelID": "UC_NqVr5AA1vziN0ZLR-QiLw",
+      "channelName": "Milo and Chip",
+      "category": "Minecraft",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "minecraft",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-12",
+      "firstSeen": "2026-12-13",
+      "title": "Holiday Kitchen Science! ?? Tasty Experiments & Festive & Fun Science Experiments | Science Max",
+      "videoUrl": "https://www.youtube.com/watch?v=z9I97W2UQKk",
+      "videoId": "z9I97W2UQKk",
+      "thumbnail": "https://i3.ytimg.com/vi/z9I97W2UQKk/hqdefault.jpg",
+      "channelID": "UC8u2mS-ZGT2PldXH8-zvx3A",
+      "channelName": "Scholastic After School",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-12",
+      "firstSeen": "2026-12-13",
+      "title": "CGI 3D Animated Short: Viqueens  | The Rookies",
+      "videoUrl": "https://www.youtube.com/watch?v=_Y9g-MgzgCM",
+      "videoId": "_Y9g-MgzgCM",
+      "thumbnail": "https://i4.ytimg.com/vi/_Y9g-MgzgCM/hqdefault.jpg",
+      "channelID": "UChRqvdy0MALQ1WK6u0FYwHw",
+      "channelName": "The Rookies",
+      "category": "Films",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "animated short",
       "watched": {
         "jonah": false,
         "kieran": false
