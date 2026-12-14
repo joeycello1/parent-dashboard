@@ -1,6 +1,50 @@
 {
-  "generatedAt": "2026-12-14T15:21:17.869Z",
+  "generatedAt": "2026-12-14T17:21:19.014Z",
   "videos": [
+    {
+      "timestamp": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "title": "Christmas Feels Warmer With Mr. Bean! | 4K | FULL COMPILATION | Mr Bean Adventures",
+      "videoUrl": "https://www.youtube.com/watch?v=P_XLdbJcQdA",
+      "videoId": "P_XLdbJcQdA",
+      "thumbnail": "https://i1.ytimg.com/vi/P_XLdbJcQdA/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "title": "Building Our Own Monster Jam Stadiums (ft. REAL Freestyle Highlights) - Monster Truck Compilation",
+      "videoUrl": "https://www.youtube.com/watch?v=CY2U9fXeMLg",
+      "videoId": "CY2U9fXeMLg",
+      "thumbnail": "https://i4.ytimg.com/vi/CY2U9fXeMLg/hqdefault.jpg",
+      "channelID": "UC5LkU2y50pyN8j1JDgEmjwg",
+      "channelName": "Kids2Kids",
+      "category": "Vids by Kids",
+      "profile": "Both",
+      "retentionDays": 50,
+      "keyword": "kids2kids",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-12-13",
       "firstSeen": "2026-12-13",
