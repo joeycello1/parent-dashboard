@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T03:21:18.417Z",
+  "generatedAt": "2026-12-15T05:21:20.609Z",
   "videos": [
     {
       "timestamp": "2026-12-14",
@@ -36,6 +36,28 @@
       "profile": "Both",
       "retentionDays": 50,
       "keyword": "kids2kids",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-14",
+      "firstSeen": "2026-12-15",
+      "title": "I Pretended to be a BABY SHARK on ONE RAFT!",
+      "videoUrl": "https://www.youtube.com/watch?v=mvGroctcBjc",
+      "videoId": "mvGroctcBjc",
+      "thumbnail": "https://i2.ytimg.com/vi/mvGroctcBjc/hqdefault.jpg",
+      "channelID": "UC_NqVr5AA1vziN0ZLR-QiLw",
+      "channelName": "Milo and Chip",
+      "category": "Minecraft",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "minecraft",
       "watched": {
         "jonah": false,
         "kieran": false
