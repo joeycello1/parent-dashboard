@@ -1,6 +1,138 @@
 {
-  "generatedAt": "2026-12-15T15:21:18.815Z",
+  "generatedAt": "2026-12-15T17:21:17.728Z",
   "videos": [
+    {
+      "timestamp": "2026-12-15",
+      "firstSeen": "2026-12-15",
+      "title": "Mr. Bean's Wild Camping Adventures! | 4K | FULL COMPILATION | Mr Bean Adventures",
+      "videoUrl": "https://www.youtube.com/watch?v=519R9Zm9wJ8",
+      "videoId": "519R9Zm9wJ8",
+      "thumbnail": "https://i2.ytimg.com/vi/519R9Zm9wJ8/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-15",
+      "firstSeen": "2026-12-15",
+      "title": "Nitrogen Cycle for Kids | STEM | Learn about the importance of nitrogen to the survival of life",
+      "videoUrl": "https://www.youtube.com/watch?v=v5sQ1NtWJR0",
+      "videoId": "v5sQ1NtWJR0",
+      "thumbnail": "https://i3.ytimg.com/vi/v5sQ1NtWJR0/hqdefault.jpg",
+      "channelID": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "channelName": "Learn Bright",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "educational, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-15",
+      "firstSeen": "2026-12-15",
+      "title": "Dangers of Eating Snow | What If You Ate Snow? ?? | Is It Safe To Eat Snow? | Dr. Binocs Show",
+      "videoUrl": "https://www.youtube.com/watch?v=DHvozO_n_b0",
+      "videoId": "DHvozO_n_b0",
+      "thumbnail": "https://i1.ytimg.com/vi/DHvozO_n_b0/hqdefault.jpg",
+      "channelID": "UCxlJ45KjG4XVcQ_hd8j227A",
+      "channelName": "Peekaboo Kidz",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "binocs",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-15",
+      "firstSeen": "2026-12-15",
+      "title": "SpongeBob & Patrick Watch Cecil in Another Dimension ? | Full Scene | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=Lwg4S1MMyUs",
+      "videoId": "Lwg4S1MMyUs",
+      "thumbnail": "https://i1.ytimg.com/vi/Lwg4S1MMyUs/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-15",
+      "firstSeen": "2026-12-15",
+      "title": "Why does a microphone go eeeEEEeeeeEE? - Shannon Odell",
+      "videoUrl": "https://www.youtube.com/watch?v=j2IWjZe09q8",
+      "videoId": "j2IWjZe09q8",
+      "thumbnail": "https://i3.ytimg.com/vi/j2IWjZe09q8/hqdefault.jpg",
+      "channelID": "UCsooa4yRKGN_zEE8iknghZA",
+      "channelName": "TED-Ed",
+      "category": "Stuff to Know",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "ted-ed",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-15",
+      "firstSeen": "2026-12-15",
+      "title": "The Looney Tunes Show MARATHON! Vol.2 ? | Looney Tuesday MEGA COMP |  @wbkids  ?",
+      "videoUrl": "https://www.youtube.com/watch?v=5BCjNvbAAKk",
+      "videoId": "5BCjNvbAAKk",
+      "thumbnail": "https://i2.ytimg.com/vi/5BCjNvbAAKk/hqdefault.jpg",
+      "channelID": "UC9trsD1jCTXXtN3xIOIU8gg",
+      "channelName": "WB Kids",
+      "category": "Looney Tunes",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "scooby",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-12-14",
       "firstSeen": "2026-12-14",
@@ -58,6 +190,50 @@
       "profile": "Both",
       "retentionDays": 60,
       "keyword": "minecraft",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-14",
+      "firstSeen": "2026-12-15",
+      "title": "How To Draw A Gingerbread Man Taking A Hot Chocolate Bath",
+      "videoUrl": "https://www.youtube.com/watch?v=263_-l4E4bs",
+      "videoId": "263_-l4E4bs",
+      "thumbnail": "https://i3.ytimg.com/vi/263_-l4E4bs/hqdefault.jpg",
+      "channelID": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "channelName": "Art for Kids",
+      "category": "Stuff to Know",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "art",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-14",
+      "firstSeen": "2026-12-15",
+      "title": "Scarftail's Power is GONE! | Weird Waters | Scholastic After School",
+      "videoUrl": "https://www.youtube.com/watch?v=JGv401_-TEc",
+      "videoId": "JGv401_-TEc",
+      "thumbnail": "https://i3.ytimg.com/vi/JGv401_-TEc/hqdefault.jpg",
+      "channelID": "UC8u2mS-ZGT2PldXH8-zvx3A",
+      "channelName": "Scholastic After School",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "science",
       "watched": {
         "jonah": false,
         "kieran": false
