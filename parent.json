@@ -1,6 +1,160 @@
 {
-  "generatedAt": "2026-12-18T03:21:13.141Z",
+  "generatedAt": "2026-12-18T05:21:13.569Z",
   "videos": [
+    {
+      "timestamp": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "title": "How To Draw A Baby Reindeer Learning To Fly",
+      "videoUrl": "https://www.youtube.com/watch?v=HyusEfLCbyc",
+      "videoId": "HyusEfLCbyc",
+      "thumbnail": "https://i1.ytimg.com/vi/HyusEfLCbyc/hqdefault.jpg",
+      "channelID": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "channelName": "Art for Kids",
+      "category": "Stuff to Know",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "art",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-17",
+      "firstSeen": "2026-12-18",
+      "title": "?? Family, Love & Holiday Cheer! Holiday Moments with Karma's World @ScholasticAfterSchool",
+      "videoUrl": "https://www.youtube.com/watch?v=_FVxrCu7fww",
+      "videoId": "_FVxrCu7fww",
+      "thumbnail": "https://i4.ytimg.com/vi/_FVxrCu7fww/hqdefault.jpg",
+      "channelID": "UC8u2mS-ZGT2PldXH8-zvx3A",
+      "channelName": "Scholastic After School",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-17",
+      "firstSeen": "2026-12-18",
+      "title": "SpongeBob's MESSIEST Foods Ever ? | 10 Minutes | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=1Hmp5kUNAEQ",
+      "videoId": "1Hmp5kUNAEQ",
+      "thumbnail": "https://i2.ytimg.com/vi/1Hmp5kUNAEQ/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-17",
+      "firstSeen": "2026-12-18",
+      "title": "Why is it so hard to solve world hunger? - Stephanie H. Smith",
+      "videoUrl": "https://www.youtube.com/watch?v=Jt-18xu2hGg",
+      "videoId": "Jt-18xu2hGg",
+      "thumbnail": "https://i3.ytimg.com/vi/Jt-18xu2hGg/hqdefault.jpg",
+      "channelID": "UCsooa4yRKGN_zEE8iknghZA",
+      "channelName": "TED-Ed",
+      "category": "Stuff to Know",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "ted-ed",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-17",
+      "firstSeen": "2026-12-18",
+      "title": "Christmas Parade GONE WRONG ?? | Scooby-Doo! Haunted Holidays | @wbkids",
+      "videoUrl": "https://www.youtube.com/watch?v=tmaLt5DqGXY",
+      "videoId": "tmaLt5DqGXY",
+      "thumbnail": "https://i1.ytimg.com/vi/tmaLt5DqGXY/hqdefault.jpg",
+      "channelID": "UC9trsD1jCTXXtN3xIOIU8gg",
+      "channelName": "WB Kids",
+      "category": "Looney Tunes",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "scooby",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-16",
+      "firstSeen": "2026-12-18",
+      "title": "I Cheated with SQUISHY DUMPLINGS in Minecraft Build Battle",
+      "videoUrl": "https://www.youtube.com/watch?v=HQdAOCdaQtU",
+      "videoId": "HQdAOCdaQtU",
+      "thumbnail": "https://i1.ytimg.com/vi/HQdAOCdaQtU/hqdefault.jpg",
+      "channelID": "UC_NqVr5AA1vziN0ZLR-QiLw",
+      "channelName": "Milo and Chip",
+      "category": "Minecraft",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "minecraft",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-16",
+      "firstSeen": "2026-12-18",
+      "title": "2D Animated Short: Layers  | The Rookies",
+      "videoUrl": "https://www.youtube.com/watch?v=KwlD3FtEV5w",
+      "videoId": "KwlD3FtEV5w",
+      "thumbnail": "https://i4.ytimg.com/vi/KwlD3FtEV5w/hqdefault.jpg",
+      "channelID": "UChRqvdy0MALQ1WK6u0FYwHw",
+      "channelName": "The Rookies",
+      "category": "Films",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "animated short",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-12-15",
       "firstSeen": "2026-12-15",
