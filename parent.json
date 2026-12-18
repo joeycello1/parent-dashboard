@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:21:16.558Z",
+  "generatedAt": "2026-12-18T17:21:15.115Z",
   "videos": [
     {
       "timestamp": "2026-12-18",
@@ -14,6 +14,160 @@
       "profile": "Both",
       "retentionDays": 30,
       "keyword": "art",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "title": "Mr. Bean Takes on the Winter Season! | 4K | FULL COMPILATION | Mr Bean Adventures",
+      "videoUrl": "https://www.youtube.com/watch?v=Jhin7gy0xvQ",
+      "videoId": "Jhin7gy0xvQ",
+      "thumbnail": "https://i3.ytimg.com/vi/Jhin7gy0xvQ/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "title": "Mr Bean Adventures | Mr Bean Animated Series! ? LIVE",
+      "videoUrl": "https://www.youtube.com/watch?v=_HKfR-Ely2c",
+      "videoId": "_HKfR-Ely2c",
+      "thumbnail": "https://i4.ytimg.com/vi/_HKfR-Ely2c/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "title": "Monster Jam & Hot Wheels Monster Trucks ? FAN MAIL Mystery Box Challenge!",
+      "videoUrl": "https://www.youtube.com/watch?v=nmdJsuN7xO4",
+      "videoId": "nmdJsuN7xO4",
+      "thumbnail": "https://i3.ytimg.com/vi/nmdJsuN7xO4/hqdefault.jpg",
+      "channelID": "UC5LkU2y50pyN8j1JDgEmjwg",
+      "channelName": "Kids2Kids",
+      "category": "Vids by Kids",
+      "profile": "Both",
+      "retentionDays": 50,
+      "keyword": "kids2kids",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "title": "Raising Babies in the Deadliest Frozen Wilderness on Earth | Nat Geo Animals",
+      "videoUrl": "https://www.youtube.com/watch?v=HWCcsJsVTbk",
+      "videoId": "HWCcsJsVTbk",
+      "thumbnail": "https://i1.ytimg.com/vi/HWCcsJsVTbk/hqdefault.jpg",
+      "channelID": "UCDPk9MG2RexnOMGTD-YnSnA",
+      "channelName": "Nat Geo Animals",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, stories",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "title": "How to Survive Hypothermia? | What Happens When Your Body Gets Too Cold? | Dr. Binocs Show",
+      "videoUrl": "https://www.youtube.com/watch?v=Z5-vrnjPjaw",
+      "videoId": "Z5-vrnjPjaw",
+      "thumbnail": "https://i3.ytimg.com/vi/Z5-vrnjPjaw/hqdefault.jpg",
+      "channelID": "UCxlJ45KjG4XVcQ_hd8j227A",
+      "channelName": "Peekaboo Kidz",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "binocs",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "title": "SpongeBob's Most CHAOTIC Moments Ever from Seasons 12?14 ? | 30 Minutes | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=bVNPL8AaUX8",
+      "videoId": "bVNPL8AaUX8",
+      "thumbnail": "https://i3.ytimg.com/vi/bVNPL8AaUX8/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "title": "Every Gokko Episode EVER! ? ? | Tom & Jerry Gokko + Looney Tunes Gokko FULL EPISODES | @wbkids",
+      "videoUrl": "https://www.youtube.com/watch?v=eOywEASzISQ",
+      "videoId": "eOywEASzISQ",
+      "thumbnail": "https://i2.ytimg.com/vi/eOywEASzISQ/hqdefault.jpg",
+      "channelID": "UC9trsD1jCTXXtN3xIOIU8gg",
+      "channelName": "WB Kids",
+      "category": "Looney Tunes",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "scooby",
       "watched": {
         "jonah": false,
         "kieran": false
