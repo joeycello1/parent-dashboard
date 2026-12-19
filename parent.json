@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T03:21:12.401Z",
+  "generatedAt": "2026-12-19T05:21:19.594Z",
   "videos": [
     {
       "timestamp": "2026-12-18",
@@ -168,6 +168,72 @@
       "profile": "Both",
       "retentionDays": 60,
       "keyword": "scooby",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-18",
+      "firstSeen": "2026-12-19",
+      "title": "How Milo Stole Christmas in Minecraft",
+      "videoUrl": "https://www.youtube.com/watch?v=qleXT_8tJT4",
+      "videoId": "qleXT_8tJT4",
+      "thumbnail": "https://i2.ytimg.com/vi/qleXT_8tJT4/hqdefault.jpg",
+      "channelID": "UC_NqVr5AA1vziN0ZLR-QiLw",
+      "channelName": "Milo and Chip",
+      "category": "Minecraft",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "minecraft",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-18",
+      "firstSeen": "2026-12-19",
+      "title": "Chillogy & Other Scary Stories | Full Episodes | Goosebumps | Scholastic After School",
+      "videoUrl": "https://www.youtube.com/watch?v=5aJY3Mg0wLU",
+      "videoId": "5aJY3Mg0wLU",
+      "thumbnail": "https://i2.ytimg.com/vi/5aJY3Mg0wLU/hqdefault.jpg",
+      "channelID": "UC8u2mS-ZGT2PldXH8-zvx3A",
+      "channelName": "Scholastic After School",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "stories, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-18",
+      "firstSeen": "2026-12-19",
+      "title": "2D Animated Short: Bubble Bubble by NAME  | The Rookies",
+      "videoUrl": "https://www.youtube.com/watch?v=fj0LkMXHnjQ",
+      "videoId": "fj0LkMXHnjQ",
+      "thumbnail": "https://i3.ytimg.com/vi/fj0LkMXHnjQ/hqdefault.jpg",
+      "channelID": "UChRqvdy0MALQ1WK6u0FYwHw",
+      "channelName": "The Rookies",
+      "category": "Films",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "animated short",
       "watched": {
         "jonah": false,
         "kieran": false
