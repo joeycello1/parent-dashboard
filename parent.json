@@ -1,6 +1,182 @@
 {
-  "generatedAt": "2026-12-19T15:21:18.637Z",
+  "generatedAt": "2026-12-19T17:21:15.451Z",
   "videos": [
+    {
+      "timestamp": "2026-12-19",
+      "firstSeen": "2026-12-19",
+      "title": "Mr. Bean Sneaks Into the Kids' Ball Pit! | 4K | FULL COMPILATION | Mr Bean Adventures",
+      "videoUrl": "https://www.youtube.com/watch?v=BFJX91gjAmA",
+      "videoId": "BFJX91gjAmA",
+      "thumbnail": "https://i3.ytimg.com/vi/BFJX91gjAmA/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-19",
+      "firstSeen": "2026-12-19",
+      "title": "Why You Never Want to Meet These Predators After Dark (Full Episode) | Nat Geo Animals",
+      "videoUrl": "https://www.youtube.com/watch?v=iX3UzUPv0Es",
+      "videoId": "iX3UzUPv0Es",
+      "thumbnail": "https://i2.ytimg.com/vi/iX3UzUPv0Es/hqdefault.jpg",
+      "channelID": "UCDPk9MG2RexnOMGTD-YnSnA",
+      "channelName": "Nat Geo Animals",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, stories",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-19",
+      "firstSeen": "2026-12-19",
+      "title": "Which Wild Cat LOVES Water? ? ? Animal Facts for Kids I Nat Geo Kids",
+      "videoUrl": "https://www.youtube.com/watch?v=-ONdXFdzz18",
+      "videoId": "-ONdXFdzz18",
+      "thumbnail": "https://i2.ytimg.com/vi/-ONdXFdzz18/hqdefault.jpg",
+      "channelID": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channelName": "Nat Geo Kids",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, educational, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-19",
+      "firstSeen": "2026-12-19",
+      "title": "Animals Living in Enchanted Winter Wonderlands ?? | Full Episode Compilation | Nat Geo Kids",
+      "videoUrl": "https://www.youtube.com/watch?v=eoJivENnzCk",
+      "videoId": "eoJivENnzCk",
+      "thumbnail": "https://i2.ytimg.com/vi/eoJivENnzCk/hqdefault.jpg",
+      "channelID": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channelName": "Nat Geo Kids",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, educational, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-19",
+      "firstSeen": "2026-12-19",
+      "title": "SpongeBob & Patrick's Best Moments from Seasons 4?6 ?? | 45 Minutes | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=BGBUM74ttyw",
+      "videoId": "BGBUM74ttyw",
+      "thumbnail": "https://i3.ytimg.com/vi/BGBUM74ttyw/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-19",
+      "firstSeen": "2026-12-19",
+      "title": "SpongeBob FREEZES During a Sled Race ??? | Full Scene | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=jQeehRd9rik",
+      "videoId": "jQeehRd9rik",
+      "thumbnail": "https://i3.ytimg.com/vi/jQeehRd9rik/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-19",
+      "firstSeen": "2026-12-19",
+      "title": "Looney Tunes | Classic Christmas Full Episodes Mega Compilation | Warner Classics",
+      "videoUrl": "https://www.youtube.com/watch?v=1GhBxBgQ_-0",
+      "videoId": "1GhBxBgQ_-0",
+      "thumbnail": "https://i2.ytimg.com/vi/1GhBxBgQ_-0/hqdefault.jpg",
+      "channelID": "UCU0rIMU3k_AsVA8d6N1B03w",
+      "channelName": "Warner Bros Classics",
+      "category": "Looney Tunes",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "bugs, daffy, foghorn, sylvester, tweety",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-19",
+      "firstSeen": "2026-12-19",
+      "title": "Winter Tales! ? ? | Tom and Jerry Tales | @wbkids",
+      "videoUrl": "https://www.youtube.com/watch?v=YQep-Tvl6No",
+      "videoId": "YQep-Tvl6No",
+      "thumbnail": "https://i2.ytimg.com/vi/YQep-Tvl6No/hqdefault.jpg",
+      "channelID": "UC9trsD1jCTXXtN3xIOIU8gg",
+      "channelName": "WB Kids",
+      "category": "Looney Tunes",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "scooby",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-12-18",
       "firstSeen": "2026-12-18",
