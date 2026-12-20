@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T03:22:00.152Z",
+  "generatedAt": "2026-12-20T05:21:13.724Z",
   "videos": [
     {
       "timestamp": "2026-12-19",
@@ -168,6 +168,28 @@
       "profile": "Both",
       "retentionDays": 60,
       "keyword": "scooby",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "title": "AD | Fizzing, Foaming Fun with the Nat Geo Amazing Reactions Chemistry Set! ? | Nat Geo Kids",
+      "videoUrl": "https://www.youtube.com/watch?v=YZMXaBbRCUU",
+      "videoId": "YZMXaBbRCUU",
+      "thumbnail": "https://i2.ytimg.com/vi/YZMXaBbRCUU/hqdefault.jpg",
+      "channelID": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channelName": "Nat Geo Kids",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, educational, science",
       "watched": {
         "jonah": false,
         "kieran": false
