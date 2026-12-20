@@ -1,6 +1,138 @@
 {
-  "generatedAt": "2026-12-20T15:21:11.888Z",
+  "generatedAt": "2026-12-20T17:21:13.361Z",
   "videos": [
+    {
+      "timestamp": "2026-12-20",
+      "firstSeen": "2026-12-20",
+      "title": "How To Draw A Christmas Tree Running Away From A Kitten",
+      "videoUrl": "https://www.youtube.com/watch?v=Nb1Id0Piu0w",
+      "videoId": "Nb1Id0Piu0w",
+      "thumbnail": "https://i3.ytimg.com/vi/Nb1Id0Piu0w/hqdefault.jpg",
+      "channelID": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "channelName": "Art for Kids",
+      "category": "Stuff to Know",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "art",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-20",
+      "firstSeen": "2026-12-20",
+      "title": "Mr. Bean Struggles to Survive the Freezing Cold! | 4K | FULL COMPILATION | Mr Bean Adventures",
+      "videoUrl": "https://www.youtube.com/watch?v=mkvjT7dajbs",
+      "videoId": "mkvjT7dajbs",
+      "thumbnail": "https://i2.ytimg.com/vi/mkvjT7dajbs/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-20",
+      "firstSeen": "2026-12-20",
+      "title": "Lily?s Christmas Journey & Fang?s Clever Tricks ?? | The Clever Bunny | Bedtime Stories for Kids",
+      "videoUrl": "https://www.youtube.com/watch?v=UGMl98cEdYA",
+      "videoId": "UGMl98cEdYA",
+      "thumbnail": "https://i2.ytimg.com/vi/UGMl98cEdYA/hqdefault.jpg",
+      "channelID": "UCoYIEq7_E9Ya75Fis0dScPQ",
+      "channelName": "Mr Book and Me",
+      "category": "Stories",
+      "profile": "Both",
+      "retentionDays": 200,
+      "keyword": "stories",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-20",
+      "firstSeen": "2026-12-20",
+      "title": "Heated Rivals Face Off (Full Episode) | Super/Natural | Nat Geo Animals",
+      "videoUrl": "https://www.youtube.com/watch?v=ZVJpIRHC-ZM",
+      "videoId": "ZVJpIRHC-ZM",
+      "thumbnail": "https://i3.ytimg.com/vi/ZVJpIRHC-ZM/hqdefault.jpg",
+      "channelID": "UCDPk9MG2RexnOMGTD-YnSnA",
+      "channelName": "Nat Geo Animals",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, stories",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-20",
+      "firstSeen": "2026-12-20",
+      "title": "The Secret Behind Airplane Meals | Made in a Day Full Episode | Airplane Meals",
+      "videoUrl": "https://www.youtube.com/watch?v=Q64UAFCS3Jg",
+      "videoId": "Q64UAFCS3Jg",
+      "thumbnail": "https://i2.ytimg.com/vi/Q64UAFCS3Jg/hqdefault.jpg",
+      "channelID": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channelName": "Nat Geo Kids",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, educational, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-20",
+      "firstSeen": "2026-12-20",
+      "title": "2 Hours of SpongeBob & Squidward's BEST Moments in Bikini Bottom ?? | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=KtMoqsVXoCg",
+      "videoId": "KtMoqsVXoCg",
+      "thumbnail": "https://i4.ytimg.com/vi/KtMoqsVXoCg/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-12-19",
       "firstSeen": "2026-12-19",
@@ -190,6 +322,28 @@
       "profile": "Both",
       "retentionDays": 80,
       "keyword": "nat geo, educational, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-19",
+      "firstSeen": "2026-12-20",
+      "title": "Birth to Death of VERITY in Minecraft!",
+      "videoUrl": "https://www.youtube.com/watch?v=rBjLDG8oLBM",
+      "videoId": "rBjLDG8oLBM",
+      "thumbnail": "https://i3.ytimg.com/vi/rBjLDG8oLBM/hqdefault.jpg",
+      "channelID": "UC_NqVr5AA1vziN0ZLR-QiLw",
+      "channelName": "Milo and Chip",
+      "category": "Minecraft",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "minecraft",
       "watched": {
         "jonah": false,
         "kieran": false
