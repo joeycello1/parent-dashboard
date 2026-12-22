@@ -1,6 +1,160 @@
 {
-  "generatedAt": "2026-12-22T15:21:18.073Z",
+  "generatedAt": "2026-12-22T17:21:19.480Z",
   "videos": [
+    {
+      "timestamp": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "title": "Winter Is Giving Mr. Bean a Hard Time! | 4K | FULL COMPILATION | Mr Bean Adventures",
+      "videoUrl": "https://www.youtube.com/watch?v=QNfkp2Qf1ic",
+      "videoId": "QNfkp2Qf1ic",
+      "thumbnail": "https://i2.ytimg.com/vi/QNfkp2Qf1ic/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "title": "Kids React to the Cutest Winter Animals! | Nat Geo Kids",
+      "videoUrl": "https://www.youtube.com/watch?v=42O2Kr_FUaM",
+      "videoId": "42O2Kr_FUaM",
+      "thumbnail": "https://i1.ytimg.com/vi/42O2Kr_FUaM/hqdefault.jpg",
+      "channelID": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channelName": "Nat Geo Kids",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, educational, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "title": "Can We Sleep for 3 Months without Doing Anything? | What if Humans Could Hibernate? | Dr Binocs Show",
+      "videoUrl": "https://www.youtube.com/watch?v=FjSjCj4bIhk",
+      "videoId": "FjSjCj4bIhk",
+      "thumbnail": "https://i3.ytimg.com/vi/FjSjCj4bIhk/hqdefault.jpg",
+      "channelID": "UCxlJ45KjG4XVcQ_hd8j227A",
+      "channelName": "Peekaboo Kidz",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "binocs",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "title": "SpongeBob & Patrick Go to the North Pole ?? | Full Scene | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=xgYurezNWB0",
+      "videoId": "xgYurezNWB0",
+      "thumbnail": "https://i1.ytimg.com/vi/xgYurezNWB0/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "title": "Why does it sometimes feel impossible to wake up? - Andrew McHill",
+      "videoUrl": "https://www.youtube.com/watch?v=ngjMB3Cq8tk",
+      "videoId": "ngjMB3Cq8tk",
+      "thumbnail": "https://i3.ytimg.com/vi/ngjMB3Cq8tk/hqdefault.jpg",
+      "channelID": "UCsooa4yRKGN_zEE8iknghZA",
+      "channelName": "TED-Ed",
+      "category": "Stuff to Know",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "ted-ed",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "title": "Tweety Bird Gets Gift Wrapped! ? | Looney Tunes | @wbkids",
+      "videoUrl": "https://www.youtube.com/watch?v=lzoIIsvRTlM",
+      "videoId": "lzoIIsvRTlM",
+      "thumbnail": "https://i1.ytimg.com/vi/lzoIIsvRTlM/hqdefault.jpg",
+      "channelID": "UC9trsD1jCTXXtN3xIOIU8gg",
+      "channelName": "WB Kids",
+      "category": "Looney Tunes",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "tweety, scooby, sylvester",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "title": "How a 3D Artist Uses AI to Protect His Creative Time",
+      "videoUrl": "https://www.youtube.com/watch?v=cYGeGY1XI-Q",
+      "videoId": "cYGeGY1XI-Q",
+      "thumbnail": "https://i4.ytimg.com/vi/cYGeGY1XI-Q/hqdefault.jpg",
+      "channelID": "UChRqvdy0MALQ1WK6u0FYwHw",
+      "channelName": "The Rookies",
+      "category": "Films",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "art",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-12-21",
       "firstSeen": "2026-12-21",
@@ -80,6 +234,50 @@
       "profile": "Both",
       "retentionDays": 60,
       "keyword": "bugs, scooby",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-21",
+      "firstSeen": "2026-12-22",
+      "title": "We Found Famous GIANT FOOTPRINTS in Minecraft!",
+      "videoUrl": "https://www.youtube.com/watch?v=sak6MT9raA0",
+      "videoId": "sak6MT9raA0",
+      "thumbnail": "https://i4.ytimg.com/vi/sak6MT9raA0/hqdefault.jpg",
+      "channelID": "UC_NqVr5AA1vziN0ZLR-QiLw",
+      "channelName": "Milo and Chip",
+      "category": "Minecraft",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "minecraft",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-21",
+      "firstSeen": "2026-12-22",
+      "title": "The Great Fish Protest! ? Can They Really Hold Their Breath That Long? Weird Waters",
+      "videoUrl": "https://www.youtube.com/watch?v=3NrOMzgokGE",
+      "videoId": "3NrOMzgokGE",
+      "thumbnail": "https://i4.ytimg.com/vi/3NrOMzgokGE/hqdefault.jpg",
+      "channelID": "UC8u2mS-ZGT2PldXH8-zvx3A",
+      "channelName": "Scholastic After School",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "science",
       "watched": {
         "jonah": false,
         "kieran": false
