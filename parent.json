@@ -1,6 +1,94 @@
 {
-  "generatedAt": "2026-12-24T15:21:15.480Z",
+  "generatedAt": "2026-12-24T17:21:26.314Z",
   "videos": [
+    {
+      "timestamp": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "title": "Mr. Bean's Unforgettable Winter Adventures! | 4K | FULL COMPILATION | Mr Bean Adventures",
+      "videoUrl": "https://www.youtube.com/watch?v=Xenv2L4NakQ",
+      "videoId": "Xenv2L4NakQ",
+      "thumbnail": "https://i1.ytimg.com/vi/Xenv2L4NakQ/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "title": "Flint the Dog Finds a New Home ? | Roman to the Rescue | Nat Geo Kids",
+      "videoUrl": "https://www.youtube.com/watch?v=9y8LqWBkNBI",
+      "videoId": "9y8LqWBkNBI",
+      "thumbnail": "https://i2.ytimg.com/vi/9y8LqWBkNBI/hqdefault.jpg",
+      "channelID": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channelName": "Nat Geo Kids",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, educational, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "title": "SpongeBob's Naughtiest Moments ?? | 30 Minutes | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=nfAOe0c7cJk",
+      "videoId": "nfAOe0c7cJk",
+      "thumbnail": "https://i3.ytimg.com/vi/nfAOe0c7cJk/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "title": "Be Cool, Scooby-Doo! MARATHON Vol.2 ? | Scooby-Doo! MEGA COMP | @wbkids ?",
+      "videoUrl": "https://www.youtube.com/watch?v=wI5J9dty2sg",
+      "videoId": "wI5J9dty2sg",
+      "thumbnail": "https://i4.ytimg.com/vi/wI5J9dty2sg/hqdefault.jpg",
+      "channelID": "UC9trsD1jCTXXtN3xIOIU8gg",
+      "channelName": "WB Kids",
+      "category": "Looney Tunes",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "scooby",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-12-23",
       "firstSeen": "2026-12-23",
@@ -58,6 +146,28 @@
       "profile": "Both",
       "retentionDays": 15,
       "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-23",
+      "firstSeen": "2026-12-24",
+      "title": "Why is Chip Leaving The Village..?",
+      "videoUrl": "https://www.youtube.com/watch?v=vXUO9KWNVRo",
+      "videoId": "vXUO9KWNVRo",
+      "thumbnail": "https://i3.ytimg.com/vi/vXUO9KWNVRo/hqdefault.jpg",
+      "channelID": "UC_NqVr5AA1vziN0ZLR-QiLw",
+      "channelName": "Milo and Chip",
+      "category": "Minecraft",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "minecraft",
       "watched": {
         "jonah": false,
         "kieran": false
