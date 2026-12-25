@@ -1,6 +1,138 @@
 {
-  "generatedAt": "2026-12-25T15:21:13.945Z",
+  "generatedAt": "2026-12-25T17:21:13.663Z",
   "videos": [
+    {
+      "timestamp": "2026-12-25",
+      "firstSeen": "2026-12-25",
+      "title": "Mr. Bean Gets Caught Up in Wedding Drama! | 4K | FULL COMPILATION | Mr Bean Adventures",
+      "videoUrl": "https://www.youtube.com/watch?v=2ZAkQ2if7gU",
+      "videoId": "2ZAkQ2if7gU",
+      "thumbnail": "https://i3.ytimg.com/vi/2ZAkQ2if7gU/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-25",
+      "firstSeen": "2026-12-25",
+      "title": "Best of Nat Geo Animals 2026: Savage Kingdom & More | MEGA Episode",
+      "videoUrl": "https://www.youtube.com/watch?v=4o1xCOXrYeQ",
+      "videoId": "4o1xCOXrYeQ",
+      "thumbnail": "https://i1.ytimg.com/vi/4o1xCOXrYeQ/hqdefault.jpg",
+      "channelID": "UCDPk9MG2RexnOMGTD-YnSnA",
+      "channelName": "Nat Geo Animals",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, stories",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-25",
+      "firstSeen": "2026-12-25",
+      "title": "The Trojan War Started with... an Apple? | Greeking Out Podcast | S6 E1 FULL EP | Nat Geo Kids",
+      "videoUrl": "https://www.youtube.com/watch?v=9EmA5J0VPW8",
+      "videoId": "9EmA5J0VPW8",
+      "thumbnail": "https://i2.ytimg.com/vi/9EmA5J0VPW8/hqdefault.jpg",
+      "channelID": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channelName": "Nat Geo Kids",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, educational, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-25",
+      "firstSeen": "2026-12-25",
+      "title": "The Origin Story of the Snowman! ? | Who Created first Snowman? | Snowmen History | Dr. Binocs Show",
+      "videoUrl": "https://www.youtube.com/watch?v=MJt-vS10wso",
+      "videoId": "MJt-vS10wso",
+      "thumbnail": "https://i2.ytimg.com/vi/MJt-vS10wso/hqdefault.jpg",
+      "channelID": "UCxlJ45KjG4XVcQ_hd8j227A",
+      "channelName": "Peekaboo Kidz",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "binocs",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-25",
+      "firstSeen": "2026-12-25",
+      "title": "SpongeBob's Happiest Moments ?? | 45 Minutes | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=HVGvQn-hE_Y",
+      "videoId": "HVGvQn-hE_Y",
+      "thumbnail": "https://i1.ytimg.com/vi/HVGvQn-hE_Y/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-25",
+      "firstSeen": "2026-12-25",
+      "title": "A Gokko Holiday & Happy New Year! ?? | Tom and Jerry Gokko FULL EPISODES | @wbkids",
+      "videoUrl": "https://www.youtube.com/watch?v=vym8Izw6LBQ",
+      "videoId": "vym8Izw6LBQ",
+      "thumbnail": "https://i3.ytimg.com/vi/vym8Izw6LBQ/hqdefault.jpg",
+      "channelID": "UC9trsD1jCTXXtN3xIOIU8gg",
+      "channelName": "WB Kids",
+      "category": "Looney Tunes",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "scooby",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-12-24",
       "firstSeen": "2026-12-24",
@@ -80,6 +212,28 @@
       "profile": "Both",
       "retentionDays": 60,
       "keyword": "scooby",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-24",
+      "firstSeen": "2026-12-25",
+      "title": "CGI 3D Animated Short: AL-1 | The Rookies",
+      "videoUrl": "https://www.youtube.com/watch?v=nVxJwvkOAc0",
+      "videoId": "nVxJwvkOAc0",
+      "thumbnail": "https://i3.ytimg.com/vi/nVxJwvkOAc0/hqdefault.jpg",
+      "channelID": "UChRqvdy0MALQ1WK6u0FYwHw",
+      "channelName": "The Rookies",
+      "category": "Films",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "animated short",
       "watched": {
         "jonah": false,
         "kieran": false
