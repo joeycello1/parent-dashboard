@@ -1,6 +1,160 @@
 {
-  "generatedAt": "2026-12-26T15:21:17.474Z",
+  "generatedAt": "2026-12-26T17:21:12.267Z",
   "videos": [
+    {
+      "timestamp": "2026-12-26",
+      "firstSeen": "2026-12-26",
+      "title": "Mr. Bean's Mini Is Frozen Solid! | 4K | FULL COMPILATION | Mr Bean Adventures",
+      "videoUrl": "https://www.youtube.com/watch?v=ceb7Rvw4s-I",
+      "videoId": "ceb7Rvw4s-I",
+      "thumbnail": "https://i4.ytimg.com/vi/ceb7Rvw4s-I/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-26",
+      "firstSeen": "2026-12-26",
+      "title": "How Animals Survive the Chaotic Weather of America's Heartland | Nat Geo Animals",
+      "videoUrl": "https://www.youtube.com/watch?v=PUMJ5QG51s0",
+      "videoId": "PUMJ5QG51s0",
+      "thumbnail": "https://i1.ytimg.com/vi/PUMJ5QG51s0/hqdefault.jpg",
+      "channelID": "UCDPk9MG2RexnOMGTD-YnSnA",
+      "channelName": "Nat Geo Animals",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, stories",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-26",
+      "firstSeen": "2026-12-26",
+      "title": "Wildest Animal Superpowers! | Compilation | Nat Geo Kids",
+      "videoUrl": "https://www.youtube.com/watch?v=Kj-9AAgyX6E",
+      "videoId": "Kj-9AAgyX6E",
+      "thumbnail": "https://i4.ytimg.com/vi/Kj-9AAgyX6E/hqdefault.jpg",
+      "channelID": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channelName": "Nat Geo Kids",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, educational, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-26",
+      "firstSeen": "2026-12-26",
+      "title": "Weird But True Full Episode Compilation | Wonders of Weird | Nat Geo Kids",
+      "videoUrl": "https://www.youtube.com/watch?v=-BjDzzXXeao",
+      "videoId": "-BjDzzXXeao",
+      "thumbnail": "https://i2.ytimg.com/vi/-BjDzzXXeao/hqdefault.jpg",
+      "channelID": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channelName": "Nat Geo Kids",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, bugs, educational, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-26",
+      "firstSeen": "2026-12-26",
+      "title": "1 Hour of One Savage Moment from EVERY SpongeBob Episode ? | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=Q1T2tb2n5lk",
+      "videoId": "Q1T2tb2n5lk",
+      "thumbnail": "https://i2.ytimg.com/vi/Q1T2tb2n5lk/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-26",
+      "firstSeen": "2026-12-26",
+      "title": "Looney Tunes | Classic Daffy Duck Mega Compilation | Warner Classics",
+      "videoUrl": "https://www.youtube.com/watch?v=7fVDbAPnBAg",
+      "videoId": "7fVDbAPnBAg",
+      "thumbnail": "https://i4.ytimg.com/vi/7fVDbAPnBAg/hqdefault.jpg",
+      "channelID": "UCU0rIMU3k_AsVA8d6N1B03w",
+      "channelName": "Warner Bros Classics",
+      "category": "Looney Tunes",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "daffy, bugs, foghorn",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-26",
+      "firstSeen": "2026-12-26",
+      "title": "Laugh Your Way Into the New Year! ? 2027 | Tom & Jerry MEGA COMPILATION | #KidsCartoons @wbkids",
+      "videoUrl": "https://www.youtube.com/watch?v=a-IvFUKbORs",
+      "videoId": "a-IvFUKbORs",
+      "thumbnail": "https://i2.ytimg.com/vi/a-IvFUKbORs/hqdefault.jpg",
+      "channelID": "UC9trsD1jCTXXtN3xIOIU8gg",
+      "channelName": "WB Kids",
+      "category": "Looney Tunes",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "scooby",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-12-25",
       "firstSeen": "2026-12-25",
@@ -124,6 +278,50 @@
       "profile": "Both",
       "retentionDays": 60,
       "keyword": "scooby",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-25",
+      "firstSeen": "2026-12-26",
+      "title": "PARENT vs KIDS Camouflage Hide and Seek in Minecraft",
+      "videoUrl": "https://www.youtube.com/watch?v=FuzVufh0THo",
+      "videoId": "FuzVufh0THo",
+      "thumbnail": "https://i3.ytimg.com/vi/FuzVufh0THo/hqdefault.jpg",
+      "channelID": "UC_NqVr5AA1vziN0ZLR-QiLw",
+      "channelName": "Milo and Chip",
+      "category": "Minecraft",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "minecraft",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-25",
+      "firstSeen": "2026-12-26",
+      "title": "How I Got My Shrunken Head & More | Full Episodes | Goosebumps | Scholastic After School",
+      "videoUrl": "https://www.youtube.com/watch?v=jbUTvTT4mOg",
+      "videoId": "jbUTvTT4mOg",
+      "thumbnail": "https://i3.ytimg.com/vi/jbUTvTT4mOg/hqdefault.jpg",
+      "channelID": "UC8u2mS-ZGT2PldXH8-zvx3A",
+      "channelName": "Scholastic After School",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "science",
       "watched": {
         "jonah": false,
         "kieran": false
