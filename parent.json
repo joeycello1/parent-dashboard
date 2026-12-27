@@ -1,6 +1,116 @@
 {
-  "generatedAt": "2026-12-27T15:21:13.493Z",
+  "generatedAt": "2026-12-27T17:21:14.116Z",
   "videos": [
+    {
+      "timestamp": "2026-12-27",
+      "firstSeen": "2026-12-27",
+      "title": "Best of Mr Bean in 2026! | 4K | FULL COMPILATION | Mr Bean Adventures",
+      "videoUrl": "https://www.youtube.com/watch?v=B0NEO7l416I",
+      "videoId": "B0NEO7l416I",
+      "thumbnail": "https://i3.ytimg.com/vi/B0NEO7l416I/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-27",
+      "firstSeen": "2026-12-27",
+      "title": "Mr. Bean's Fridge Is in Desperate Need of Cleaning! | 4K | FULL COMPILATION | Mr Bean Adventures",
+      "videoUrl": "https://www.youtube.com/watch?v=ekjbkvhMUeY",
+      "videoId": "ekjbkvhMUeY",
+      "thumbnail": "https://i2.ytimg.com/vi/ekjbkvhMUeY/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-27",
+      "firstSeen": "2026-12-27",
+      "title": "Ryan Reynolds Introduces Nature's Strangest Creatures | Animal Oddballs | Nat Geo Animals",
+      "videoUrl": "https://www.youtube.com/watch?v=42jDoZjbOwQ",
+      "videoId": "42jDoZjbOwQ",
+      "thumbnail": "https://i1.ytimg.com/vi/42jDoZjbOwQ/hqdefault.jpg",
+      "channelID": "UCDPk9MG2RexnOMGTD-YnSnA",
+      "channelName": "Nat Geo Animals",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, stories",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-27",
+      "firstSeen": "2026-12-27",
+      "title": "Baby Animals Down Under Full Episode | Sea Turtles, Penguins and More Island Babies! | Nat Geo Kids",
+      "videoUrl": "https://www.youtube.com/watch?v=AYa93m-LH4c",
+      "videoId": "AYa93m-LH4c",
+      "thumbnail": "https://i2.ytimg.com/vi/AYa93m-LH4c/hqdefault.jpg",
+      "channelID": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channelName": "Nat Geo Kids",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, educational, science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-27",
+      "firstSeen": "2026-12-27",
+      "title": "One Krabby Patty Moment From EVERY SpongeBob Episode Ever ? | 3 Hours | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=_HWaYiTObLA",
+      "videoId": "_HWaYiTObLA",
+      "thumbnail": "https://i4.ytimg.com/vi/_HWaYiTObLA/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-12-26",
       "firstSeen": "2026-12-26",
@@ -146,6 +256,28 @@
       "profile": "Both",
       "retentionDays": 60,
       "keyword": "scooby",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-26",
+      "firstSeen": "2026-12-27",
+      "title": "NOOB vs PRO: DUCK SONG Safest Security House Build Challenge to Protect My Family",
+      "videoUrl": "https://www.youtube.com/watch?v=n7itXsjjCRs",
+      "videoId": "n7itXsjjCRs",
+      "thumbnail": "https://i3.ytimg.com/vi/n7itXsjjCRs/hqdefault.jpg",
+      "channelID": "UC_NqVr5AA1vziN0ZLR-QiLw",
+      "channelName": "Milo and Chip",
+      "category": "Minecraft",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "minecraft",
       "watched": {
         "jonah": false,
         "kieran": false
