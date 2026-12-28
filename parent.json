@@ -1,6 +1,72 @@
 {
-  "generatedAt": "2026-12-28T15:21:14.377Z",
+  "generatedAt": "2026-12-28T17:21:13.211Z",
   "videos": [
+    {
+      "timestamp": "2026-12-28",
+      "firstSeen": "2026-12-28",
+      "title": "Enjoy the Winter Season With Mr Bean! | 4K | FULL COMPILATION | Mr Bean Adventures",
+      "videoUrl": "https://www.youtube.com/watch?v=hT-rZqR9M_s",
+      "videoId": "hT-rZqR9M_s",
+      "thumbnail": "https://i1.ytimg.com/vi/hT-rZqR9M_s/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-28",
+      "firstSeen": "2026-12-28",
+      "title": "Surviving the Cold | Full Episodes | The Magic School Bus | Scholastic After School",
+      "videoUrl": "https://www.youtube.com/watch?v=dGtv4agqKYY",
+      "videoId": "dGtv4agqKYY",
+      "thumbnail": "https://i1.ytimg.com/vi/dGtv4agqKYY/hqdefault.jpg",
+      "channelID": "UC8u2mS-ZGT2PldXH8-zvx3A",
+      "channelName": "Scholastic After School",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-28",
+      "firstSeen": "2026-12-28",
+      "title": "Gabe Landeskog ? Looney Tunes Presents: Sports Talk with Bugs Bunny | @GenerationWB",
+      "videoUrl": "https://www.youtube.com/watch?v=QpAbr3kAbds",
+      "videoId": "QpAbr3kAbds",
+      "thumbnail": "https://i2.ytimg.com/vi/QpAbr3kAbds/hqdefault.jpg",
+      "channelID": "UCzWxR7srCLRQLTr1CaLStig",
+      "channelName": "WB",
+      "category": "Looney Tunes",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "bugs, scooby",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-12-27",
       "firstSeen": "2026-12-27",
