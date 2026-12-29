@@ -1,6 +1,94 @@
 {
-  "generatedAt": "2026-12-29T15:21:26.310Z",
+  "generatedAt": "2026-12-29T17:21:30.065Z",
   "videos": [
+    {
+      "timestamp": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "title": "Mr. Bean's Camping Trip Takes a Spooky Turn! | 4K | FULL COMPILATION | Mr Bean Adventures",
+      "videoUrl": "https://www.youtube.com/watch?v=T7MNLXS9ds8",
+      "videoId": "T7MNLXS9ds8",
+      "thumbnail": "https://i1.ytimg.com/vi/T7MNLXS9ds8/hqdefault.jpg",
+      "channelID": "UC977n5nXRn8MDuGQjwxkOLw",
+      "channelName": "Cartoons for Kids - Mr Bean",
+      "category": "Mr Bean",
+      "profile": "Both",
+      "retentionDays": 30,
+      "keyword": "mr bean",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "title": "Best Learning Videos of 2026 | Hornet Sting, Vecna, Tongue-eating Louse & More | Dr. Binocs Show",
+      "videoUrl": "https://www.youtube.com/watch?v=UYdIfi8x2ew",
+      "videoId": "UYdIfi8x2ew",
+      "thumbnail": "https://i2.ytimg.com/vi/UYdIfi8x2ew/hqdefault.jpg",
+      "channelID": "UCxlJ45KjG4XVcQ_hd8j227A",
+      "channelName": "Peekaboo Kidz",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "binocs",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "title": "SpongeBob & Patrick Find a MAGIC Wishing Well ?? | Full Scene | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=GuagnBnHD5w",
+      "videoId": "GuagnBnHD5w",
+      "thumbnail": "https://i4.ytimg.com/vi/GuagnBnHD5w/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-29",
+      "firstSeen": "2026-12-29",
+      "title": "A Looney New Year Party! ??  | Looney Tunes | @wbkids",
+      "videoUrl": "https://www.youtube.com/watch?v=DdQ6gT-zSZc",
+      "videoId": "DdQ6gT-zSZc",
+      "thumbnail": "https://i1.ytimg.com/vi/DdQ6gT-zSZc/hqdefault.jpg",
+      "channelID": "UC9trsD1jCTXXtN3xIOIU8gg",
+      "channelName": "WB Kids",
+      "category": "Looney Tunes",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "scooby",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-12-28",
       "firstSeen": "2026-12-28",
@@ -58,6 +146,50 @@
       "profile": "Both",
       "retentionDays": 60,
       "keyword": "bugs, scooby",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "title": "I Found a SECRET ROOM Inside Our Toilet!",
+      "videoUrl": "https://www.youtube.com/watch?v=aHzTi1Frlak",
+      "videoId": "aHzTi1Frlak",
+      "thumbnail": "https://i2.ytimg.com/vi/aHzTi1Frlak/hqdefault.jpg",
+      "channelID": "UC_NqVr5AA1vziN0ZLR-QiLw",
+      "channelName": "Milo and Chip",
+      "category": "Minecraft",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "minecraft",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-28",
+      "firstSeen": "2026-12-29",
+      "title": "Sprat's Big Surprise | Cartoons for Kids | Weird Waters | @ScholasticAfterSchool",
+      "videoUrl": "https://www.youtube.com/watch?v=39Bm1OD_SkQ",
+      "videoId": "39Bm1OD_SkQ",
+      "thumbnail": "https://i4.ytimg.com/vi/39Bm1OD_SkQ/hqdefault.jpg",
+      "channelID": "UC8u2mS-ZGT2PldXH8-zvx3A",
+      "channelName": "Scholastic After School",
+      "category": "Science",
+      "profile": "Both",
+      "retentionDays": 60,
+      "keyword": "science",
       "watched": {
         "jonah": false,
         "kieran": false
