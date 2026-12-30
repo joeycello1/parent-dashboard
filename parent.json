@@ -1,6 +1,50 @@
 {
-  "generatedAt": "2026-12-30T15:21:15.825Z",
+  "generatedAt": "2026-12-30T17:21:16.982Z",
   "videos": [
+    {
+      "timestamp": "2026-12-30",
+      "firstSeen": "2026-12-30",
+      "title": "Betty White Goes Wild: Her Big Cat Adventure! | Nat Geo Animals",
+      "videoUrl": "https://www.youtube.com/watch?v=_B8oLPwTXYo",
+      "videoId": "_B8oLPwTXYo",
+      "thumbnail": "https://i4.ytimg.com/vi/_B8oLPwTXYo/hqdefault.jpg",
+      "channelID": "UCDPk9MG2RexnOMGTD-YnSnA",
+      "channelName": "Nat Geo Animals",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, stories",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-30",
+      "firstSeen": "2026-12-30",
+      "title": "1 Hour of SpongeBob's Best FOOD Moments from Classic Episodes ? | SpongeBob",
+      "videoUrl": "https://www.youtube.com/watch?v=2VumWNXGTTM",
+      "videoId": "2VumWNXGTTM",
+      "thumbnail": "https://i3.ytimg.com/vi/2VumWNXGTTM/hqdefault.jpg",
+      "channelID": "UCx27Pkk8plpiosF14qXq-VA",
+      "channelName": "SpongeBob Official",
+      "category": "Spongebob",
+      "profile": "Both",
+      "retentionDays": 15,
+      "keyword": "spongebob",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
     {
       "timestamp": "2026-12-29",
       "firstSeen": "2026-12-29",
@@ -190,6 +234,28 @@
       "profile": "Both",
       "retentionDays": 60,
       "keyword": "science",
+      "watched": {
+        "jonah": false,
+        "kieran": false
+      },
+      "rating": {
+        "jonah": "",
+        "kieran": ""
+      }
+    },
+    {
+      "timestamp": "2026-12-28",
+      "firstSeen": "2026-12-30",
+      "title": "? LIVE! 24 Hours of 5 Minute Stories Livestream ??? | Nat Geo Kids",
+      "videoUrl": "https://www.youtube.com/watch?v=DX5rO93zXhI",
+      "videoId": "DX5rO93zXhI",
+      "thumbnail": "https://i1.ytimg.com/vi/DX5rO93zXhI/hqdefault.jpg",
+      "channelID": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "channelName": "Nat Geo Kids",
+      "category": "Nature",
+      "profile": "Both",
+      "retentionDays": 80,
+      "keyword": "nat geo, stories, reading",
       "watched": {
         "jonah": false,
         "kieran": false
